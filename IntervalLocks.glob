@@ -1,0 +1,3088 @@
+DIGEST c585c082240b6f70b75784446267e626
+FIntervalLocks
+R1194:1197 Coq.Lists.List <> <> lib
+R1199:1203 Coq.Arith.Arith <> <> lib
+R1205:1208 Coq.Bool.Bool <> <> lib
+R1210:1212 Coq.micromega.Lia <> <> lib
+R1222:1234 Coq.Lists.List ListNotations <> mod
+def 1466:1471 <> client
+R1476:1478 Coq.Init.Datatypes <> nat ind
+ind 1492:1495 <> mode
+constr 1507:1512 <> Shared
+constr 1516:1524 <> Exclusive
+def 1539:1546 <> mode_eqb
+R1557:1560 IntervalLocks <> mode ind
+binder 1549:1550 <> m1:3
+binder 1552:1553 <> m2:4
+R1565:1568 Coq.Init.Datatypes <> bool ind
+R1585:1586 IntervalLocks <> m2:4 var
+R1581:1582 IntervalLocks <> m1:3 var
+R1597:1602 IntervalLocks <> Shared constr
+R1605:1610 IntervalLocks <> Shared constr
+R1615:1618 Coq.Init.Datatypes <> true constr
+R1624:1632 IntervalLocks <> Exclusive constr
+R1635:1643 IntervalLocks <> Exclusive constr
+R1648:1651 Coq.Init.Datatypes <> true constr
+R1665:1669 Coq.Init.Datatypes <> false constr
+prf 1685:1695 <> mode_eqb_eq
+binder 1706:1707 <> m1:7
+binder 1709:1710 <> m2:8
+R1734:1738 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R1727:1729 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1713:1720 IntervalLocks <> mode_eqb def
+R1722:1723 IntervalLocks <> m1:7 var
+R1725:1726 IntervalLocks <> m2:8 var
+R1730:1733 Coq.Init.Datatypes <> true constr
+R1741:1743 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R1739:1740 IntervalLocks <> m1:7 var
+R1744:1745 IntervalLocks <> m2:8 var
+rec 1936:1940 <> entry
+proj 1957:1965 <> en_client
+proj 1979:1983 <> en_lo
+proj 1994:1998 <> en_hi
+proj 2009:2015 <> en_mode
+R1969:1974 IntervalLocks <> client def
+R1987:1989 Coq.Init.Datatypes <> nat ind
+R2002:2004 Coq.Init.Datatypes <> nat ind
+R2019:2022 IntervalLocks <> mode ind
+def 2100:2104 <> table
+R2109:2112 Coq.Init.Datatypes <> list ind
+R2114:2118 IntervalLocks <> entry rec
+def 2339:2345 <> overlap
+R2366:2368 Coq.Init.Datatypes <> nat ind
+binder 2348:2350 <> lo1:14
+binder 2352:2354 <> hi1:15
+binder 2356:2358 <> lo2:16
+binder 2360:2362 <> hi2:17
+R2373:2376 Coq.Init.Datatypes <> bool ind
+R2383:2383 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2394:2399 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2410:2410 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2387:2390 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R2384:2386 IntervalLocks <> lo1:14 var
+R2391:2393 IntervalLocks <> hi2:17 var
+R2403:2406 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R2400:2402 IntervalLocks <> lo2:16 var
+R2407:2409 IntervalLocks <> hi1:15 var
+def 2425:2434 <> en_overlap
+R2445:2449 IntervalLocks <> entry rec
+binder 2437:2438 <> e1:18
+binder 2440:2441 <> e2:19
+R2454:2457 Coq.Init.Datatypes <> bool ind
+R2464:2470 IntervalLocks <> overlap def
+R2476:2480 IntervalLocks <> en_lo proj
+R2472:2473 IntervalLocks <> e1:18 var
+R2487:2491 IntervalLocks <> en_hi proj
+R2483:2484 IntervalLocks <> e1:18 var
+R2498:2502 IntervalLocks <> en_lo proj
+R2494:2495 IntervalLocks <> e2:19 var
+R2509:2513 IntervalLocks <> en_hi proj
+R2505:2506 IntervalLocks <> e2:19 var
+def 2727:2732 <> blocks
+R2743:2747 IntervalLocks <> entry rec
+binder 2735:2737 <> req:20
+binder 2739:2739 <> e:21
+R2752:2755 Coq.Init.Datatypes <> bool ind
+R2828:2833 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2806:2811 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2762:2765 Coq.Init.Datatypes <> negb def
+R2768:2774 Coq.Arith.PeanoNat Nat eqb def
+R2781:2789 IntervalLocks <> en_client proj
+R2776:2778 IntervalLocks <> req:20 var
+R2795:2803 IntervalLocks <> en_client proj
+R2792:2792 IntervalLocks <> e:21 var
+R2812:2821 IntervalLocks <> en_overlap def
+R2823:2825 IntervalLocks <> req:20 var
+R2827:2827 IntervalLocks <> e:21 var
+R2834:2837 Coq.Init.Datatypes <> negb def
+R2869:2872 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2840:2847 IntervalLocks <> mode_eqb def
+R2854:2860 IntervalLocks <> en_mode proj
+R2849:2851 IntervalLocks <> req:20 var
+R2863:2868 IntervalLocks <> Shared constr
+R2873:2880 IntervalLocks <> mode_eqb def
+R2885:2891 IntervalLocks <> en_mode proj
+R2882:2882 IntervalLocks <> e:21 var
+R2894:2899 IntervalLocks <> Shared constr
+def 2915:2922 <> can_lock
+R2929:2933 IntervalLocks <> table def
+binder 2925:2925 <> t:22
+R2941:2946 IntervalLocks <> client def
+binder 2937:2937 <> c:23
+R2958:2960 Coq.Init.Datatypes <> nat ind
+binder 2950:2951 <> lo:24
+binder 2953:2954 <> hi:25
+R2968:2971 IntervalLocks <> mode ind
+binder 2964:2964 <> m:26
+R2976:2979 Coq.Init.Datatypes <> bool ind
+R2986:2986 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2995:2999 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2989:2992 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R2987:2988 IntervalLocks <> lo:24 var
+R2993:2994 IntervalLocks <> hi:25 var
+R3000:3006 Coq.Lists.List <> forallb def
+R3055:3055 IntervalLocks <> t:22 var
+binder 3013:3013 <> e:27
+R3018:3021 Coq.Init.Datatypes <> negb def
+R3024:3029 IntervalLocks <> blocks def
+R3032:3038 IntervalLocks <> mkEntry constr
+R3040:3040 IntervalLocks <> c:23 var
+R3042:3043 IntervalLocks <> lo:24 var
+R3045:3046 IntervalLocks <> hi:25 var
+R3048:3048 IntervalLocks <> m:26 var
+R3051:3051 IntervalLocks <> e:27 var
+def 3180:3183 <> lock
+R3190:3194 IntervalLocks <> table def
+binder 3186:3186 <> t:28
+R3202:3207 IntervalLocks <> client def
+binder 3198:3198 <> c:29
+R3219:3221 Coq.Init.Datatypes <> nat ind
+binder 3211:3212 <> lo:30
+binder 3214:3215 <> hi:31
+R3229:3232 IntervalLocks <> mode ind
+binder 3225:3225 <> m:32
+R3239:3244 Coq.Init.Datatypes <> option ind
+R3246:3250 IntervalLocks <> table def
+R3260:3267 IntervalLocks <> can_lock def
+R3269:3269 IntervalLocks <> t:28 var
+R3271:3271 IntervalLocks <> c:29 var
+R3273:3274 IntervalLocks <> lo:30 var
+R3276:3277 IntervalLocks <> hi:31 var
+R3279:3279 IntervalLocks <> m:32 var
+R3321:3324 Coq.Init.Datatypes <> None constr
+R3286:3289 Coq.Init.Datatypes <> Some constr
+R3309:3312 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R3292:3298 IntervalLocks <> mkEntry constr
+R3300:3300 IntervalLocks <> c:29 var
+R3302:3303 IntervalLocks <> lo:30 var
+R3305:3306 IntervalLocks <> hi:31 var
+R3308:3308 IntervalLocks <> m:32 var
+R3313:3313 IntervalLocks <> t:28 var
+def 3407:3413 <> matches
+R3420:3425 IntervalLocks <> client def
+binder 3416:3416 <> c:33
+R3437:3439 Coq.Init.Datatypes <> nat ind
+binder 3429:3430 <> lo:34
+binder 3432:3433 <> hi:35
+R3447:3451 IntervalLocks <> entry rec
+binder 3443:3443 <> e:36
+R3456:3459 Coq.Init.Datatypes <> bool ind
+R3535:3540 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R3512:3518 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R3534:3534 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R3489:3495 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R3511:3511 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R3466:3472 Coq.Arith.PeanoNat Nat eqb def
+R3474:3474 IntervalLocks <> c:33 var
+R3479:3487 IntervalLocks <> en_client proj
+R3476:3476 IntervalLocks <> e:36 var
+R3498:3501 Coq.Arith.PeanoNat <> ::nat_scope:x_'=?'_x not
+R3496:3497 IntervalLocks <> lo:34 var
+R3505:3509 IntervalLocks <> en_lo proj
+R3502:3502 IntervalLocks <> e:36 var
+R3521:3524 Coq.Arith.PeanoNat <> ::nat_scope:x_'=?'_x not
+R3519:3520 IntervalLocks <> hi:35 var
+R3528:3532 IntervalLocks <> en_hi proj
+R3525:3525 IntervalLocks <> e:36 var
+R3541:3548 IntervalLocks <> mode_eqb def
+R3553:3559 IntervalLocks <> en_mode proj
+R3550:3550 IntervalLocks <> e:36 var
+R3562:3567 IntervalLocks <> Shared constr
+def 3642:3652 <> sole_holder
+R3659:3663 IntervalLocks <> table def
+binder 3655:3655 <> t:37
+R3671:3676 IntervalLocks <> client def
+binder 3667:3667 <> c:38
+R3688:3690 Coq.Init.Datatypes <> nat ind
+binder 3680:3681 <> lo:39
+binder 3683:3684 <> hi:40
+R3695:3698 Coq.Init.Datatypes <> bool ind
+R3705:3711 Coq.Lists.List <> forallb def
+R3812:3812 IntervalLocks <> t:37 var
+binder 3718:3718 <> e:41
+R3746:3769 Coq.Init.Datatypes <> ::bool_scope:x_'||'_x not
+R3723:3729 Coq.Arith.PeanoNat Nat eqb def
+R3731:3731 IntervalLocks <> c:38 var
+R3736:3744 IntervalLocks <> en_client proj
+R3733:3733 IntervalLocks <> e:41 var
+R3770:3773 Coq.Init.Datatypes <> negb def
+R3776:3782 IntervalLocks <> overlap def
+R3784:3785 IntervalLocks <> lo:39 var
+R3787:3788 IntervalLocks <> hi:40 var
+R3793:3797 IntervalLocks <> en_lo proj
+R3790:3790 IntervalLocks <> e:41 var
+R3803:3807 IntervalLocks <> en_hi proj
+R3800:3800 IntervalLocks <> e:41 var
+def 3827:3839 <> set_exclusive
+R3846:3850 IntervalLocks <> entry rec
+binder 3842:3842 <> e:42
+R3855:3859 IntervalLocks <> entry rec
+R3866:3872 IntervalLocks <> mkEntry constr
+R3877:3885 IntervalLocks <> en_client proj
+R3874:3874 IntervalLocks <> e:42 var
+R3891:3895 IntervalLocks <> en_lo proj
+R3888:3888 IntervalLocks <> e:42 var
+R3901:3905 IntervalLocks <> en_hi proj
+R3898:3898 IntervalLocks <> e:42 var
+R3908:3916 IntervalLocks <> Exclusive constr
+def 4137:4143 <> upgrade
+R4150:4154 IntervalLocks <> table def
+binder 4146:4146 <> t:43
+R4162:4167 IntervalLocks <> client def
+binder 4158:4158 <> c:44
+R4179:4181 Coq.Init.Datatypes <> nat ind
+binder 4171:4172 <> lo:45
+binder 4174:4175 <> hi:46
+R4186:4191 Coq.Init.Datatypes <> option ind
+R4193:4197 IntervalLocks <> table def
+R4234:4237 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R4207:4213 Coq.Lists.List <> existsb def
+R4233:4233 IntervalLocks <> t:43 var
+R4216:4222 IntervalLocks <> matches def
+R4224:4224 IntervalLocks <> c:44 var
+R4226:4227 IntervalLocks <> lo:45 var
+R4229:4230 IntervalLocks <> hi:46 var
+R4238:4248 IntervalLocks <> sole_holder def
+R4250:4250 IntervalLocks <> t:43 var
+R4252:4252 IntervalLocks <> c:44 var
+R4254:4255 IntervalLocks <> lo:45 var
+R4257:4258 IntervalLocks <> hi:46 var
+R4347:4350 Coq.Init.Datatypes <> None constr
+R4267:4270 Coq.Init.Datatypes <> Some constr
+R4273:4275 Coq.Lists.List <> map def
+R4337:4337 IntervalLocks <> t:43 var
+binder 4282:4282 <> e:47
+R4290:4296 IntervalLocks <> matches def
+R4298:4298 IntervalLocks <> c:44 var
+R4300:4301 IntervalLocks <> lo:45 var
+R4303:4304 IntervalLocks <> hi:46 var
+R4306:4306 IntervalLocks <> e:47 var
+R4334:4334 IntervalLocks <> e:47 var
+R4313:4325 IntervalLocks <> set_exclusive def
+R4327:4327 IntervalLocks <> e:47 var
+def 4459:4469 <> req_upgrade
+R4476:4480 IntervalLocks <> table def
+binder 4472:4472 <> t:48
+R4488:4493 IntervalLocks <> client def
+binder 4484:4484 <> c:49
+R4505:4507 Coq.Init.Datatypes <> nat ind
+binder 4497:4498 <> lo:50
+binder 4500:4501 <> hi:51
+R4512:4516 IntervalLocks <> table def
+R4529:4535 IntervalLocks <> upgrade def
+R4537:4537 IntervalLocks <> t:48 var
+R4539:4539 IntervalLocks <> c:49 var
+R4541:4542 IntervalLocks <> lo:50 var
+R4544:4545 IntervalLocks <> hi:51 var
+R4556:4559 Coq.Init.Datatypes <> Some constr
+R4574:4577 Coq.Init.Datatypes <> None constr
+R4582:4582 IntervalLocks <> t:48 var
+def 4724:4731 <> subtract
+R4742:4744 Coq.Init.Datatypes <> nat ind
+binder 4734:4735 <> lo:52
+binder 4737:4738 <> hi:53
+R4752:4756 IntervalLocks <> entry rec
+binder 4748:4748 <> e:54
+R4761:4764 Coq.Init.Datatypes <> list ind
+R4766:4770 IntervalLocks <> entry rec
+R4777:4777 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R4880:4889 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R4992:4992 Coq.Init.Datatypes <> ::list_scope:x_'++'_x not
+R4790:4793 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R4784:4788 IntervalLocks <> en_lo proj
+R4781:4781 IntervalLocks <> e:54 var
+R4794:4795 IntervalLocks <> lo:52 var
+R4878:4879 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R4805:4805 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R4868:4868 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R4806:4812 IntervalLocks <> mkEntry constr
+R4817:4825 IntervalLocks <> en_client proj
+R4814:4814 IntervalLocks <> e:54 var
+R4831:4835 IntervalLocks <> en_lo proj
+R4828:4828 IntervalLocks <> e:54 var
+R4839:4841 Coq.Init.Peano <> min abbrev
+R4846:4850 IntervalLocks <> en_hi proj
+R4843:4843 IntervalLocks <> e:54 var
+R4853:4854 IntervalLocks <> lo:52 var
+R4860:4866 IntervalLocks <> en_mode proj
+R4857:4857 IntervalLocks <> e:54 var
+R4895:4898 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R4893:4894 IntervalLocks <> hi:53 var
+R4902:4906 IntervalLocks <> en_hi proj
+R4899:4899 IntervalLocks <> e:54 var
+R4990:4991 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R4917:4917 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R4980:4980 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R4918:4924 IntervalLocks <> mkEntry constr
+R4929:4937 IntervalLocks <> en_client proj
+R4926:4926 IntervalLocks <> e:54 var
+R4941:4943 Coq.Init.Peano <> max abbrev
+R4948:4952 IntervalLocks <> en_lo proj
+R4945:4945 IntervalLocks <> e:54 var
+R4955:4956 IntervalLocks <> hi:53 var
+R4962:4966 IntervalLocks <> en_hi proj
+R4959:4959 IntervalLocks <> e:54 var
+R4972:4978 IntervalLocks <> en_mode proj
+R4969:4969 IntervalLocks <> e:54 var
+def 5140:5146 <> release
+R5153:5157 IntervalLocks <> table def
+binder 5149:5149 <> t:55
+R5165:5170 IntervalLocks <> client def
+binder 5161:5161 <> c:56
+R5182:5184 Coq.Init.Datatypes <> nat ind
+binder 5174:5175 <> lo:57
+binder 5177:5178 <> hi:58
+R5189:5193 IntervalLocks <> table def
+R5205:5208 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R5203:5204 IntervalLocks <> lo:57 var
+R5209:5210 IntervalLocks <> hi:58 var
+R5358:5358 IntervalLocks <> t:55 var
+R5219:5226 Coq.Lists.List <> flat_map def
+R5349:5349 IntervalLocks <> t:55 var
+binder 5233:5233 <> e:59
+R5241:5247 Coq.Arith.PeanoNat Nat eqb def
+R5249:5249 IntervalLocks <> c:56 var
+R5254:5262 IntervalLocks <> en_client proj
+R5251:5251 IntervalLocks <> e:59 var
+R5344:5344 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R5346:5346 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R5345:5345 IntervalLocks <> e:59 var
+R5296:5303 IntervalLocks <> subtract def
+R5305:5306 IntervalLocks <> lo:57 var
+R5308:5309 IntervalLocks <> hi:58 var
+R5311:5311 IntervalLocks <> e:59 var
+def 5554:5559 <> covers
+R5566:5570 IntervalLocks <> entry rec
+binder 5562:5562 <> e:60
+R5578:5580 Coq.Init.Datatypes <> nat ind
+binder 5574:5574 <> x:61
+R5604:5607 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R5609:5611 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R5598:5602 IntervalLocks <> en_lo proj
+R5595:5595 IntervalLocks <> e:60 var
+R5608:5608 IntervalLocks <> x:61 var
+R5608:5608 IntervalLocks <> x:61 var
+R5615:5619 IntervalLocks <> en_hi proj
+R5612:5612 IntervalLocks <> e:60 var
+def 5669:5673 <> holds
+R5680:5684 IntervalLocks <> table def
+binder 5676:5676 <> t:62
+R5692:5697 IntervalLocks <> client def
+binder 5688:5688 <> c:63
+R5705:5707 Coq.Init.Datatypes <> nat ind
+binder 5701:5701 <> x:64
+R5722:5728 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R5730:5731 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 5729:5729 <> e:65
+R5738:5741 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R5732:5733 Coq.Lists.List <> In def
+R5737:5737 IntervalLocks <> t:62 var
+R5735:5735 IntervalLocks <> e:65 var
+R5759:5762 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R5755:5757 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5745:5753 IntervalLocks <> en_client proj
+R5742:5742 IntervalLocks <> e:65 var
+R5758:5758 IntervalLocks <> c:63 var
+R5763:5768 IntervalLocks <> covers def
+R5770:5770 IntervalLocks <> e:65 var
+R5772:5772 IntervalLocks <> x:64 var
+def 5845:5854 <> holds_mode
+R5861:5865 IntervalLocks <> table def
+binder 5857:5857 <> t:66
+R5873:5878 IntervalLocks <> client def
+binder 5869:5869 <> c:67
+R5886:5888 Coq.Init.Datatypes <> nat ind
+binder 5882:5882 <> x:68
+R5896:5899 IntervalLocks <> mode ind
+binder 5892:5892 <> m:69
+R5914:5920 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R5922:5923 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 5921:5921 <> e:70
+R5930:5933 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R5924:5925 Coq.Lists.List <> In def
+R5929:5929 IntervalLocks <> t:66 var
+R5927:5927 IntervalLocks <> e:70 var
+R5951:5954 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R5947:5949 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5937:5945 IntervalLocks <> en_client proj
+R5934:5934 IntervalLocks <> e:70 var
+R5950:5950 IntervalLocks <> c:67 var
+R5965:5968 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R5955:5960 IntervalLocks <> covers def
+R5962:5962 IntervalLocks <> e:70 var
+R5964:5964 IntervalLocks <> x:68 var
+R5980:5982 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R5972:5978 IntervalLocks <> en_mode proj
+R5969:5969 IntervalLocks <> e:70 var
+R5983:5983 IntervalLocks <> m:69 var
+def 6227:6231 <> valid
+R6238:6242 IntervalLocks <> table def
+binder 6234:6234 <> t:71
+binder 6264:6264 <> e:72
+R6273:6276 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6267:6268 Coq.Lists.List <> In def
+R6272:6272 IntervalLocks <> t:71 var
+R6270:6270 IntervalLocks <> e:72 var
+R6286:6288 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R6280:6284 IntervalLocks <> en_lo proj
+R6277:6277 IntervalLocks <> e:72 var
+R6292:6296 IntervalLocks <> en_hi proj
+R6289:6289 IntervalLocks <> e:72 var
+def 6439:6448 <> noconflict
+R6455:6459 IntervalLocks <> table def
+binder 6451:6451 <> t:73
+binder 6481:6482 <> e1:74
+binder 6484:6485 <> e2:75
+R6495:6498 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6488:6489 Coq.Lists.List <> In def
+R6494:6494 IntervalLocks <> t:73 var
+R6491:6492 IntervalLocks <> e1:74 var
+R6506:6513 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6499:6500 Coq.Lists.List <> In def
+R6505:6505 IntervalLocks <> t:73 var
+R6502:6503 IntervalLocks <> e2:75 var
+R6546:6553 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6528:6531 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R6518:6526 IntervalLocks <> en_client proj
+R6514:6515 IntervalLocks <> e1:74 var
+R6536:6544 IntervalLocks <> en_client proj
+R6532:6533 IntervalLocks <> e2:75 var
+R6577:6580 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6564:6566 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R6558:6562 IntervalLocks <> en_lo proj
+R6554:6555 IntervalLocks <> e1:74 var
+R6571:6575 IntervalLocks <> en_hi proj
+R6567:6568 IntervalLocks <> e2:75 var
+R6604:6611 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R6591:6593 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R6585:6589 IntervalLocks <> en_lo proj
+R6581:6582 IntervalLocks <> e2:75 var
+R6598:6602 IntervalLocks <> en_hi proj
+R6594:6595 IntervalLocks <> e1:74 var
+R6633:6636 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R6624:6626 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6616:6622 IntervalLocks <> en_mode proj
+R6612:6613 IntervalLocks <> e1:74 var
+R6627:6632 IntervalLocks <> Shared constr
+R6649:6651 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6641:6647 IntervalLocks <> en_mode proj
+R6637:6638 IntervalLocks <> e2:75 var
+R6652:6657 IntervalLocks <> Shared constr
+def 6672:6673 <> wf
+R6680:6684 IntervalLocks <> table def
+binder 6676:6676 <> t:76
+R6704:6707 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R6697:6701 IntervalLocks <> valid def
+R6703:6703 IntervalLocks <> t:76 var
+R6708:6717 IntervalLocks <> noconflict def
+R6719:6719 IntervalLocks <> t:76 var
+prf 6906:6917 <> overlap_true
+binder 6928:6930 <> lo1:77
+binder 6932:6934 <> hi1:78
+binder 6936:6938 <> lo2:79
+binder 6940:6942 <> hi2:80
+R6977:6981 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R6970:6972 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R6947:6953 IntervalLocks <> overlap def
+R6955:6957 IntervalLocks <> lo1:77 var
+R6959:6961 IntervalLocks <> hi1:78 var
+R6963:6965 IntervalLocks <> lo2:79 var
+R6967:6969 IntervalLocks <> hi2:80 var
+R6973:6976 Coq.Init.Datatypes <> true constr
+R6991:6994 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R6985:6987 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R6982:6984 IntervalLocks <> lo1:77 var
+R6988:6990 IntervalLocks <> hi2:80 var
+R6998:7000 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R6995:6997 IntervalLocks <> lo2:79 var
+R7001:7003 IntervalLocks <> hi1:78 var
+R7030:7036 IntervalLocks <> overlap def
+R7047:7059 Coq.Bool.Bool <> andb_true_iff thm
+R7063:7072 Coq.Arith.PeanoNat Nat ltb_lt thm
+R7047:7059 Coq.Bool.Bool <> andb_true_iff thm
+R7047:7059 Coq.Bool.Bool <> andb_true_iff thm
+R7063:7072 Coq.Arith.PeanoNat Nat ltb_lt thm
+R7063:7072 Coq.Arith.PeanoNat Nat ltb_lt thm
+R7063:7072 Coq.Arith.PeanoNat Nat ltb_lt thm
+R7063:7072 Coq.Arith.PeanoNat Nat ltb_lt thm
+prf 7094:7106 <> overlap_false
+binder 7117:7119 <> lo1:81
+binder 7121:7123 <> hi1:82
+binder 7125:7127 <> lo2:83
+binder 7129:7131 <> hi2:84
+R7167:7171 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R7159:7161 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7136:7142 IntervalLocks <> overlap def
+R7144:7146 IntervalLocks <> lo1:81 var
+R7148:7150 IntervalLocks <> hi1:82 var
+R7152:7154 IntervalLocks <> lo2:83 var
+R7156:7158 IntervalLocks <> hi2:84 var
+R7162:7166 Coq.Init.Datatypes <> false constr
+R7182:7185 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R7175:7178 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R7172:7174 IntervalLocks <> hi2:84 var
+R7179:7181 IntervalLocks <> lo1:81 var
+R7189:7192 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R7186:7188 IntervalLocks <> hi1:82 var
+R7193:7195 IntervalLocks <> lo2:83 var
+R7222:7228 IntervalLocks <> overlap def
+R7239:7252 Coq.Bool.Bool <> andb_false_iff thm
+R7256:7265 Coq.Arith.PeanoNat Nat ltb_ge thm
+R7239:7252 Coq.Bool.Bool <> andb_false_iff thm
+R7239:7252 Coq.Bool.Bool <> andb_false_iff thm
+R7256:7265 Coq.Arith.PeanoNat Nat ltb_ge thm
+R7256:7265 Coq.Arith.PeanoNat Nat ltb_ge thm
+R7256:7265 Coq.Arith.PeanoNat Nat ltb_ge thm
+R7256:7265 Coq.Arith.PeanoNat Nat ltb_ge thm
+prf 7287:7298 <> matches_spec
+binder 7309:7309 <> c:85
+binder 7311:7312 <> lo:86
+binder 7314:7315 <> hi:87
+binder 7317:7317 <> e:88
+R7346:7352 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R7339:7341 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7322:7328 IntervalLocks <> matches def
+R7330:7330 IntervalLocks <> c:85 var
+R7332:7333 IntervalLocks <> lo:86 var
+R7335:7336 IntervalLocks <> hi:87 var
+R7338:7338 IntervalLocks <> e:88 var
+R7342:7345 Coq.Init.Datatypes <> true constr
+R7370:7373 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R7366:7368 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7356:7364 IntervalLocks <> en_client proj
+R7353:7353 IntervalLocks <> e:88 var
+R7369:7369 IntervalLocks <> c:85 var
+R7388:7391 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R7383:7385 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7377:7381 IntervalLocks <> en_lo proj
+R7374:7374 IntervalLocks <> e:88 var
+R7386:7387 IntervalLocks <> lo:86 var
+R7406:7409 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R7401:7403 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7395:7399 IntervalLocks <> en_hi proj
+R7392:7392 IntervalLocks <> e:88 var
+R7404:7405 IntervalLocks <> hi:87 var
+R7421:7423 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7413:7419 IntervalLocks <> en_mode proj
+R7410:7410 IntervalLocks <> e:88 var
+R7424:7429 IntervalLocks <> Shared constr
+R7466:7472 IntervalLocks <> matches def
+R7486:7498 Coq.Bool.Bool <> andb_true_iff thm
+R7502:7511 Coq.Arith.PeanoNat Nat eqb_eq thm
+R7514:7524 IntervalLocks <> mode_eqb_eq thm
+R7486:7498 Coq.Bool.Bool <> andb_true_iff thm
+R7486:7498 Coq.Bool.Bool <> andb_true_iff thm
+R7486:7498 Coq.Bool.Bool <> andb_true_iff thm
+R7486:7498 Coq.Bool.Bool <> andb_true_iff thm
+R7486:7498 Coq.Bool.Bool <> andb_true_iff thm
+R7502:7511 Coq.Arith.PeanoNat Nat eqb_eq thm
+R7502:7511 Coq.Arith.PeanoNat Nat eqb_eq thm
+R7502:7511 Coq.Arith.PeanoNat Nat eqb_eq thm
+R7502:7511 Coq.Arith.PeanoNat Nat eqb_eq thm
+R7502:7511 Coq.Arith.PeanoNat Nat eqb_eq thm
+R7514:7524 IntervalLocks <> mode_eqb_eq thm
+R7514:7524 IntervalLocks <> mode_eqb_eq thm
+prf 7563:7578 <> sole_holder_spec
+binder 7589:7589 <> t:89
+binder 7591:7591 <> c:90
+binder 7593:7594 <> lo:91
+binder 7596:7597 <> hi:92
+R7630:7637 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R7713:7713 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R7623:7625 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7602:7612 IntervalLocks <> sole_holder def
+R7614:7614 IntervalLocks <> t:89 var
+R7616:7616 IntervalLocks <> c:90 var
+R7618:7619 IntervalLocks <> lo:91 var
+R7621:7622 IntervalLocks <> hi:92 var
+R7626:7629 Coq.Init.Datatypes <> true constr
+binder 7645:7645 <> e:93
+R7654:7657 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R7648:7649 Coq.Lists.List <> In def
+R7653:7653 IntervalLocks <> t:89 var
+R7651:7651 IntervalLocks <> e:93 var
+R7675:7678 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R7671:7673 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R7661:7669 IntervalLocks <> en_client proj
+R7658:7658 IntervalLocks <> e:93 var
+R7674:7674 IntervalLocks <> c:90 var
+R7694:7697 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R7688:7691 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R7682:7686 IntervalLocks <> en_hi proj
+R7679:7679 IntervalLocks <> e:93 var
+R7692:7693 IntervalLocks <> lo:91 var
+R7700:7703 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R7698:7699 IntervalLocks <> hi:92 var
+R7707:7711 IntervalLocks <> en_lo proj
+R7704:7704 IntervalLocks <> e:93 var
+R7750:7760 IntervalLocks <> sole_holder def
+R7771:7784 Coq.Lists.List <> forallb_forall thm
+R7771:7784 Coq.Lists.List <> forallb_forall thm
+R7771:7784 Coq.Lists.List <> forallb_forall thm
+R7846:7857 Coq.Bool.Bool <> orb_true_iff thm
+R7846:7857 Coq.Bool.Bool <> orb_true_iff thm
+R7886:7895 Coq.Arith.PeanoNat Nat eqb_eq thm
+R7886:7895 Coq.Arith.PeanoNat Nat eqb_eq thm
+R7940:7952 Coq.Bool.Bool <> negb_true_iff thm
+R7940:7952 Coq.Bool.Bool <> negb_true_iff thm
+R7966:7978 IntervalLocks <> overlap_false thm
+R7966:7978 IntervalLocks <> overlap_false thm
+R8102:8113 Coq.Bool.Bool <> orb_true_iff thm
+R8102:8113 Coq.Bool.Bool <> orb_true_iff thm
+R8159:8168 Coq.Arith.PeanoNat Nat eqb_eq thm
+R8159:8168 Coq.Arith.PeanoNat Nat eqb_eq thm
+R8209:8221 Coq.Bool.Bool <> negb_true_iff thm
+R8224:8236 IntervalLocks <> overlap_false thm
+R8209:8221 Coq.Bool.Bool <> negb_true_iff thm
+R8224:8236 IntervalLocks <> overlap_false thm
+R8273:8285 Coq.Bool.Bool <> negb_true_iff thm
+R8288:8300 IntervalLocks <> overlap_false thm
+R8273:8285 Coq.Bool.Bool <> negb_true_iff thm
+R8288:8300 IntervalLocks <> overlap_false thm
+prf 8331:8347 <> existsb_false_iff
+binder 8359:8359 <> A:94
+R8375:8378 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8374:8374 IntervalLocks <> A:94 var
+R8379:8382 Coq.Init.Datatypes <> bool ind
+binder 8370:8370 <> f:95
+R8390:8393 Coq.Init.Datatypes <> list ind
+R8395:8395 IntervalLocks <> A:94 var
+binder 8386:8386 <> l:96
+R8420:8425 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R8457:8457 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R8412:8414 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8401:8407 Coq.Lists.List <> existsb def
+R8411:8411 IntervalLocks <> l:96 var
+R8409:8409 IntervalLocks <> f:95 var
+R8415:8419 Coq.Init.Datatypes <> false constr
+binder 8433:8433 <> x:97
+R8442:8445 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8436:8437 Coq.Lists.List <> In def
+R8441:8441 IntervalLocks <> l:96 var
+R8439:8439 IntervalLocks <> x:97 var
+R8449:8451 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8446:8446 IntervalLocks <> f:95 var
+R8448:8448 IntervalLocks <> x:97 var
+R8452:8456 Coq.Init.Datatypes <> false constr
+R8580:8582 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8569:8575 Coq.Lists.List <> existsb def
+R8583:8586 Coq.Init.Datatypes <> true constr
+R8599:8612 Coq.Lists.List <> existsb_exists thm
+R8580:8582 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8569:8575 Coq.Lists.List <> existsb def
+R8583:8586 Coq.Init.Datatypes <> true constr
+R8599:8612 Coq.Lists.List <> existsb_exists thm
+R8663:8669 Coq.Lists.List <> existsb def
+R8663:8669 Coq.Lists.List <> existsb def
+R8709:8722 Coq.Lists.List <> existsb_exists thm
+R8709:8722 Coq.Lists.List <> existsb_exists thm
+prf 8797:8813 <> forallb_false_iff
+binder 8825:8825 <> A:98
+R8841:8844 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R8840:8840 IntervalLocks <> A:98 var
+R8845:8848 Coq.Init.Datatypes <> bool ind
+binder 8836:8836 <> f:99
+R8856:8859 Coq.Init.Datatypes <> list ind
+R8861:8861 IntervalLocks <> A:98 var
+binder 8852:8852 <> l:100
+R8886:8891 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R8923:8923 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R8878:8880 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8867:8873 Coq.Lists.List <> forallb def
+R8877:8877 IntervalLocks <> l:100 var
+R8875:8875 IntervalLocks <> f:99 var
+R8881:8885 Coq.Init.Datatypes <> false constr
+R8892:8898 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R8900:8901 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 8899:8899 <> x:101
+R8908:8911 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R8902:8903 Coq.Lists.List <> In def
+R8907:8907 IntervalLocks <> l:100 var
+R8905:8905 IntervalLocks <> x:101 var
+R8915:8917 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R8912:8912 IntervalLocks <> f:99 var
+R8914:8914 IntervalLocks <> x:101 var
+R8918:8922 Coq.Init.Datatypes <> false constr
+R9041:9054 Coq.Bool.Bool <> andb_false_iff thm
+R9041:9054 Coq.Bool.Bool <> andb_false_iff thm
+R9041:9054 Coq.Bool.Bool <> andb_false_iff thm
+prf 9343:9359 <> not_blocks_shared
+binder 9370:9372 <> req:102
+binder 9374:9374 <> e:103
+R9399:9404 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9391:9393 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9379:9384 IntervalLocks <> blocks def
+R9386:9388 IntervalLocks <> req:102 var
+R9390:9390 IntervalLocks <> e:103 var
+R9394:9398 Coq.Init.Datatypes <> false constr
+R9437:9442 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9420:9423 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R9410:9418 IntervalLocks <> en_client proj
+R9405:9407 IntervalLocks <> req:102 var
+R9427:9435 IntervalLocks <> en_client proj
+R9424:9424 IntervalLocks <> e:103 var
+R9466:9471 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R9459:9461 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9443:9452 IntervalLocks <> en_overlap def
+R9454:9456 IntervalLocks <> req:102 var
+R9458:9458 IntervalLocks <> e:103 var
+R9462:9465 Coq.Init.Datatypes <> true constr
+R9494:9497 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R9485:9487 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9477:9483 IntervalLocks <> en_mode proj
+R9472:9474 IntervalLocks <> req:102 var
+R9488:9493 IntervalLocks <> Shared constr
+R9509:9511 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R9501:9507 IntervalLocks <> en_mode proj
+R9498:9498 IntervalLocks <> e:103 var
+R9512:9517 IntervalLocks <> Shared constr
+R9560:9565 IntervalLocks <> blocks def
+R9582:9595 Coq.Bool.Bool <> andb_false_iff thm
+R9582:9595 Coq.Bool.Bool <> andb_false_iff thm
+R9625:9638 Coq.Bool.Bool <> andb_false_iff thm
+R9625:9638 Coq.Bool.Bool <> andb_false_iff thm
+R9670:9683 Coq.Bool.Bool <> negb_false_iff thm
+R9670:9683 Coq.Bool.Bool <> negb_false_iff thm
+R9698:9707 Coq.Arith.PeanoNat Nat eqb_eq thm
+R9698:9707 Coq.Arith.PeanoNat Nat eqb_eq thm
+R9756:9769 Coq.Bool.Bool <> negb_false_iff thm
+R9756:9769 Coq.Bool.Bool <> negb_false_iff thm
+R9784:9792 Coq.Init.Datatypes <> andb_prop thm
+R9784:9792 Coq.Init.Datatypes <> andb_prop thm
+R9824:9834 IntervalLocks <> mode_eqb_eq thm
+R9824:9834 IntervalLocks <> mode_eqb_eq thm
+R9850:9860 IntervalLocks <> mode_eqb_eq thm
+R9850:9860 IntervalLocks <> mode_eqb_eq thm
+prf 10078:10094 <> lock_preserves_wf
+binder 10105:10105 <> t:104
+binder 10107:10107 <> c:105
+binder 10109:10110 <> lo:106
+binder 10112:10113 <> hi:107
+binder 10115:10115 <> m:108
+binder 10117:10118 <> t':109
+R10127:10130 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10123:10124 IntervalLocks <> wf def
+R10126:10126 IntervalLocks <> t:104 var
+R10157:10160 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10147:10149 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10131:10134 IntervalLocks <> lock def
+R10136:10136 IntervalLocks <> t:104 var
+R10138:10138 IntervalLocks <> c:105 var
+R10140:10141 IntervalLocks <> lo:106 var
+R10143:10144 IntervalLocks <> hi:107 var
+R10146:10146 IntervalLocks <> m:108 var
+R10150:10153 Coq.Init.Datatypes <> Some constr
+R10155:10156 IntervalLocks <> t':109 var
+R10161:10162 IntervalLocks <> wf def
+R10164:10165 IntervalLocks <> t':109 var
+R10226:10229 IntervalLocks <> lock def
+R10251:10258 IntervalLocks <> can_lock def
+R10251:10258 IntervalLocks <> can_lock def
+R10344:10351 IntervalLocks <> can_lock def
+R10365:10373 Coq.Init.Datatypes <> andb_prop thm
+R10365:10373 Coq.Init.Datatypes <> andb_prop thm
+R10402:10411 Coq.Arith.PeanoNat Nat ltb_lt thm
+R10402:10411 Coq.Arith.PeanoNat Nat ltb_lt thm
+R10429:10442 Coq.Lists.List <> forallb_forall thm
+R10429:10442 Coq.Lists.List <> forallb_forall thm
+R10429:10442 Coq.Lists.List <> forallb_forall thm
+R10465:10471 IntervalLocks <> mkEntry constr
+R10465:10471 IntervalLocks <> mkEntry constr
+binder 10512:10512 <> e:110
+R10521:10524 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10515:10516 Coq.Lists.List <> In def
+R10518:10518 IntervalLocks <> e:110 var
+R10536:10538 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10525:10530 IntervalLocks <> blocks def
+R10535:10535 IntervalLocks <> e:110 var
+R10539:10543 Coq.Init.Datatypes <> false constr
+binder 10512:10512 <> e:111
+R10521:10524 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R10515:10516 Coq.Lists.List <> In def
+R10518:10518 IntervalLocks <> e:111 var
+R10536:10538 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R10525:10530 IntervalLocks <> blocks def
+R10535:10535 IntervalLocks <> e:111 var
+R10539:10543 Coq.Init.Datatypes <> false constr
+R10595:10607 Coq.Bool.Bool <> negb_true_iff thm
+R10595:10607 Coq.Bool.Bool <> negb_true_iff thm
+R10846:10862 IntervalLocks <> not_blocks_shared thm
+R10846:10862 IntervalLocks <> not_blocks_shared thm
+R10940:10949 IntervalLocks <> en_overlap def
+R10952:10958 IntervalLocks <> overlap def
+R10986:10998 Coq.Bool.Bool <> andb_true_iff thm
+R10986:10998 Coq.Bool.Bool <> andb_true_iff thm
+R11014:11023 Coq.Arith.PeanoNat Nat ltb_lt thm
+R11014:11023 Coq.Arith.PeanoNat Nat ltb_lt thm
+R11014:11023 Coq.Arith.PeanoNat Nat ltb_lt thm
+R11083:11086 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R11074:11076 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11066:11072 IntervalLocks <> en_mode proj
+R11077:11082 IntervalLocks <> Shared constr
+R11099:11101 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11091:11097 IntervalLocks <> en_mode proj
+R11102:11107 IntervalLocks <> Shared constr
+R11083:11086 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R11074:11076 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11066:11072 IntervalLocks <> en_mode proj
+R11077:11082 IntervalLocks <> Shared constr
+R11099:11101 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11091:11097 IntervalLocks <> en_mode proj
+R11102:11107 IntervalLocks <> Shared constr
+R11126:11142 IntervalLocks <> not_blocks_shared thm
+R11126:11142 IntervalLocks <> not_blocks_shared thm
+R11228:11237 IntervalLocks <> en_overlap def
+R11240:11246 IntervalLocks <> overlap def
+R11276:11288 Coq.Bool.Bool <> andb_true_iff thm
+R11276:11288 Coq.Bool.Bool <> andb_true_iff thm
+R11304:11313 Coq.Arith.PeanoNat Nat ltb_lt thm
+R11304:11313 Coq.Arith.PeanoNat Nat ltb_lt thm
+R11304:11313 Coq.Arith.PeanoNat Nat ltb_lt thm
+prf 11473:11481 <> lock_some
+binder 11492:11492 <> t:112
+binder 11494:11494 <> c:113
+binder 11496:11497 <> lo:114
+binder 11499:11500 <> hi:115
+binder 11502:11502 <> m:116
+binder 11504:11505 <> t':117
+R11536:11541 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11526:11528 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11510:11513 IntervalLocks <> lock def
+R11515:11515 IntervalLocks <> t:112 var
+R11517:11517 IntervalLocks <> c:113 var
+R11519:11520 IntervalLocks <> lo:114 var
+R11522:11523 IntervalLocks <> hi:115 var
+R11525:11525 IntervalLocks <> m:116 var
+R11529:11532 Coq.Init.Datatypes <> Some constr
+R11534:11535 IntervalLocks <> t':117 var
+R11569:11574 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R11544:11546 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11542:11543 IntervalLocks <> t':117 var
+R11564:11567 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R11547:11553 IntervalLocks <> mkEntry constr
+R11555:11555 IntervalLocks <> c:113 var
+R11557:11558 IntervalLocks <> lo:114 var
+R11560:11561 IntervalLocks <> hi:115 var
+R11563:11563 IntervalLocks <> m:116 var
+R11568:11568 IntervalLocks <> t:112 var
+R11582:11588 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R11645:11645 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R11577:11579 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R11575:11576 IntervalLocks <> lo:114 var
+R11580:11581 IntervalLocks <> hi:115 var
+binder 11596:11596 <> e:118
+R11605:11608 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R11599:11600 Coq.Lists.List <> In def
+R11604:11604 IntervalLocks <> t:112 var
+R11602:11602 IntervalLocks <> e:118 var
+R11637:11639 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R11609:11614 IntervalLocks <> blocks def
+R11617:11623 IntervalLocks <> mkEntry constr
+R11625:11625 IntervalLocks <> c:113 var
+R11627:11628 IntervalLocks <> lo:114 var
+R11630:11631 IntervalLocks <> hi:115 var
+R11633:11633 IntervalLocks <> m:116 var
+R11636:11636 IntervalLocks <> e:118 var
+R11640:11644 Coq.Init.Datatypes <> false constr
+R11689:11692 IntervalLocks <> lock def
+R11712:11719 IntervalLocks <> can_lock def
+R11712:11719 IntervalLocks <> can_lock def
+R11797:11804 IntervalLocks <> can_lock def
+R11818:11826 Coq.Init.Datatypes <> andb_prop thm
+R11818:11826 Coq.Init.Datatypes <> andb_prop thm
+R11853:11862 Coq.Arith.PeanoNat Nat ltb_lt thm
+R11853:11862 Coq.Arith.PeanoNat Nat ltb_lt thm
+R11879:11892 Coq.Lists.List <> forallb_forall thm
+R11879:11892 Coq.Lists.List <> forallb_forall thm
+R11879:11892 Coq.Lists.List <> forallb_forall thm
+R11971:11983 Coq.Bool.Bool <> negb_true_iff thm
+R11971:11983 Coq.Bool.Bool <> negb_true_iff thm
+prf 12118:12130 <> lock_none_iff
+binder 12141:12141 <> t:119
+binder 12143:12143 <> c:120
+binder 12145:12146 <> lo:121
+binder 12148:12149 <> hi:122
+binder 12151:12151 <> m:123
+R12179:12185 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R12172:12174 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12156:12159 IntervalLocks <> lock def
+R12161:12161 IntervalLocks <> t:119 var
+R12163:12163 IntervalLocks <> c:120 var
+R12165:12166 IntervalLocks <> lo:121 var
+R12168:12169 IntervalLocks <> hi:122 var
+R12171:12171 IntervalLocks <> m:123 var
+R12175:12178 Coq.Init.Datatypes <> None constr
+R12194:12198 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R12254:12254 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R12188:12191 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R12186:12187 IntervalLocks <> hi:122 var
+R12192:12193 IntervalLocks <> lo:121 var
+R12199:12205 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R12207:12208 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 12206:12206 <> e:124
+R12215:12218 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R12209:12210 Coq.Lists.List <> In def
+R12214:12214 IntervalLocks <> t:119 var
+R12212:12212 IntervalLocks <> e:124 var
+R12247:12249 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R12219:12224 IntervalLocks <> blocks def
+R12227:12233 IntervalLocks <> mkEntry constr
+R12235:12235 IntervalLocks <> c:120 var
+R12237:12238 IntervalLocks <> lo:121 var
+R12240:12241 IntervalLocks <> hi:122 var
+R12243:12243 IntervalLocks <> m:123 var
+R12246:12246 IntervalLocks <> e:124 var
+R12250:12253 Coq.Init.Datatypes <> true constr
+R12293:12296 IntervalLocks <> lock def
+R12299:12306 IntervalLocks <> can_lock def
+R12321:12321 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R12330:12334 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R12324:12327 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R12335:12341 Coq.Lists.List <> forallb def
+binder 12348:12348 <> e:125
+R12353:12356 Coq.Init.Datatypes <> negb def
+R12359:12364 IntervalLocks <> blocks def
+R12367:12373 IntervalLocks <> mkEntry constr
+R12386:12386 IntervalLocks <> e:125 var
+R12321:12321 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R12330:12334 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R12324:12327 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R12335:12341 Coq.Lists.List <> forallb def
+binder 12348:12348 <> e:126
+R12353:12356 Coq.Init.Datatypes <> negb def
+R12359:12364 IntervalLocks <> blocks def
+R12367:12373 IntervalLocks <> mkEntry constr
+R12386:12386 IntervalLocks <> e:126 var
+R12410:12418 Coq.Init.Datatypes <> andb_prop thm
+R12410:12418 Coq.Init.Datatypes <> andb_prop thm
+R12447:12456 Coq.Arith.PeanoNat Nat ltb_lt thm
+R12447:12456 Coq.Arith.PeanoNat Nat ltb_lt thm
+R12473:12486 Coq.Lists.List <> forallb_forall thm
+R12473:12486 Coq.Lists.List <> forallb_forall thm
+R12473:12486 Coq.Lists.List <> forallb_forall thm
+R12680:12693 Coq.Bool.Bool <> andb_false_iff thm
+R12680:12693 Coq.Bool.Bool <> andb_false_iff thm
+R12730:12739 Coq.Arith.PeanoNat Nat ltb_ge thm
+R12730:12739 Coq.Arith.PeanoNat Nat ltb_ge thm
+R12773:12777 Coq.Init.Logic <> proj1 thm
+R12780:12796 IntervalLocks <> forallb_false_iff thm
+R12773:12777 Coq.Init.Logic <> proj1 thm
+R12780:12796 IntervalLocks <> forallb_false_iff thm
+R12842:12855 Coq.Bool.Bool <> negb_false_iff thm
+R12842:12855 Coq.Bool.Bool <> negb_false_iff thm
+prf 12979:12993 <> lock_holds_mode
+binder 13004:13004 <> t:127
+binder 13006:13006 <> c:128
+binder 13008:13009 <> lo:129
+binder 13011:13012 <> hi:130
+binder 13014:13014 <> m:131
+binder 13016:13017 <> t':132
+binder 13019:13020 <> c':133
+binder 13022:13022 <> x:134
+binder 13024:13025 <> m':135
+R13056:13062 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13150:13150 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R13046:13048 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13030:13033 IntervalLocks <> lock def
+R13035:13035 IntervalLocks <> t:127 var
+R13037:13037 IntervalLocks <> c:128 var
+R13039:13040 IntervalLocks <> lo:129 var
+R13042:13043 IntervalLocks <> hi:130 var
+R13045:13045 IntervalLocks <> m:131 var
+R13049:13052 Coq.Init.Datatypes <> Some constr
+R13054:13055 IntervalLocks <> t':132 var
+R13084:13091 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R13063:13072 IntervalLocks <> holds_mode def
+R13074:13075 IntervalLocks <> t':132 var
+R13077:13078 IntervalLocks <> c':133 var
+R13080:13080 IntervalLocks <> x:134 var
+R13082:13083 IntervalLocks <> m':135 var
+R13092:13092 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R13125:13129 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R13099:13102 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R13095:13097 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13093:13094 IntervalLocks <> c':133 var
+R13098:13098 IntervalLocks <> c:128 var
+R13115:13118 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R13105:13108 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R13110:13112 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R13103:13104 IntervalLocks <> lo:129 var
+R13109:13109 IntervalLocks <> x:134 var
+R13109:13109 IntervalLocks <> x:134 var
+R13113:13114 IntervalLocks <> hi:130 var
+R13121:13123 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R13119:13120 IntervalLocks <> m':135 var
+R13124:13124 IntervalLocks <> m:131 var
+R13130:13139 IntervalLocks <> holds_mode def
+R13141:13141 IntervalLocks <> t:127 var
+R13143:13144 IntervalLocks <> c':133 var
+R13146:13146 IntervalLocks <> x:134 var
+R13148:13149 IntervalLocks <> m':135 var
+R13203:13211 IntervalLocks <> lock_some thm
+R13203:13211 IntervalLocks <> lock_some thm
+R13308:13313 IntervalLocks <> covers def
+R13472:13478 IntervalLocks <> mkEntry constr
+R13472:13478 IntervalLocks <> mkEntry constr
+prf 13751:13767 <> holds_mode_exists
+binder 13778:13778 <> t:136
+binder 13780:13780 <> c:137
+binder 13782:13782 <> x:138
+R13798:13803 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R13832:13832 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R13787:13791 IntervalLocks <> holds def
+R13793:13793 IntervalLocks <> t:136 var
+R13795:13795 IntervalLocks <> c:137 var
+R13797:13797 IntervalLocks <> x:138 var
+R13804:13810 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R13812:13813 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 13811:13811 <> m:139
+R13814:13823 IntervalLocks <> holds_mode def
+R13825:13825 IntervalLocks <> t:136 var
+R13827:13827 IntervalLocks <> c:137 var
+R13829:13829 IntervalLocks <> x:138 var
+R13831:13831 IntervalLocks <> m:139 var
+R13907:13913 IntervalLocks <> en_mode proj
+R13907:13913 IntervalLocks <> en_mode proj
+prf 14003:14012 <> lock_holds
+binder 14023:14023 <> t:140
+binder 14025:14025 <> c:141
+binder 14027:14028 <> lo:142
+binder 14030:14031 <> hi:143
+binder 14033:14033 <> m:144
+binder 14035:14036 <> t':145
+binder 14038:14039 <> c':146
+binder 14041:14041 <> x:147
+R14072:14078 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14137:14137 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14062:14064 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14046:14049 IntervalLocks <> lock def
+R14051:14051 IntervalLocks <> t:140 var
+R14053:14053 IntervalLocks <> c:141 var
+R14055:14056 IntervalLocks <> lo:142 var
+R14058:14059 IntervalLocks <> hi:143 var
+R14061:14061 IntervalLocks <> m:144 var
+R14065:14068 Coq.Init.Datatypes <> Some constr
+R14070:14071 IntervalLocks <> t':145 var
+R14092:14096 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R14079:14083 IntervalLocks <> holds def
+R14085:14086 IntervalLocks <> t':145 var
+R14088:14089 IntervalLocks <> c':146 var
+R14091:14091 IntervalLocks <> x:147 var
+R14097:14097 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R14120:14124 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R14104:14107 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R14100:14102 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14098:14099 IntervalLocks <> c':146 var
+R14103:14103 IntervalLocks <> c:141 var
+R14110:14113 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R14115:14117 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R14108:14109 IntervalLocks <> lo:142 var
+R14114:14114 IntervalLocks <> x:147 var
+R14114:14114 IntervalLocks <> x:147 var
+R14118:14119 IntervalLocks <> hi:143 var
+R14125:14129 IntervalLocks <> holds def
+R14131:14131 IntervalLocks <> t:140 var
+R14133:14134 IntervalLocks <> c':146 var
+R14136:14136 IntervalLocks <> x:147 var
+R14188:14204 IntervalLocks <> holds_mode_exists thm
+R14188:14204 IntervalLocks <> holds_mode_exists thm
+R14188:14204 IntervalLocks <> holds_mode_exists thm
+R14188:14204 IntervalLocks <> holds_mode_exists thm
+R14188:14204 IntervalLocks <> holds_mode_exists thm
+R14249:14253 Coq.Init.Logic <> proj1 thm
+R14256:14270 IntervalLocks <> lock_holds_mode thm
+R14249:14253 Coq.Init.Logic <> proj1 thm
+R14256:14270 IntervalLocks <> lock_holds_mode thm
+R14435:14439 Coq.Init.Logic <> proj2 thm
+R14442:14456 IntervalLocks <> lock_holds_mode thm
+R14435:14439 Coq.Init.Logic <> proj2 thm
+R14442:14456 IntervalLocks <> lock_holds_mode thm
+R14523:14527 Coq.Init.Logic <> proj2 thm
+R14530:14544 IntervalLocks <> lock_holds_mode thm
+R14523:14527 Coq.Init.Logic <> proj2 thm
+R14530:14544 IntervalLocks <> lock_holds_mode thm
+prf 14796:14810 <> upgrade_is_some
+binder 14821:14821 <> t:148
+binder 14823:14823 <> c:149
+binder 14825:14826 <> lo:150
+binder 14828:14829 <> hi:151
+binder 14831:14832 <> t':152
+R14864:14869 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R14854:14856 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14837:14843 IntervalLocks <> upgrade def
+R14845:14845 IntervalLocks <> t:148 var
+R14847:14847 IntervalLocks <> c:149 var
+R14849:14850 IntervalLocks <> lo:150 var
+R14852:14853 IntervalLocks <> hi:151 var
+R14857:14860 Coq.Init.Datatypes <> Some constr
+R14862:14863 IntervalLocks <> t':152 var
+R14870:14870 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R14988:14994 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R14871:14877 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R14880:14881 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 14878:14879 <> em:153
+R14889:14892 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R14882:14883 Coq.Lists.List <> In def
+R14888:14888 IntervalLocks <> t:148 var
+R14885:14886 IntervalLocks <> em:153 var
+R14911:14914 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R14907:14909 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14897:14905 IntervalLocks <> en_client proj
+R14893:14894 IntervalLocks <> em:153 var
+R14910:14910 IntervalLocks <> c:149 var
+R14930:14947 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R14925:14927 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14919:14923 IntervalLocks <> en_lo proj
+R14915:14916 IntervalLocks <> em:153 var
+R14928:14929 IntervalLocks <> lo:150 var
+R14963:14966 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R14958:14960 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14952:14956 IntervalLocks <> en_hi proj
+R14948:14949 IntervalLocks <> em:153 var
+R14961:14962 IntervalLocks <> hi:151 var
+R14979:14981 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R14971:14977 IntervalLocks <> en_mode proj
+R14967:14968 IntervalLocks <> em:153 var
+R14982:14987 IntervalLocks <> Shared constr
+R14995:14995 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R15071:15077 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+binder 15003:15003 <> e:154
+R15012:15015 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15006:15007 Coq.Lists.List <> In def
+R15011:15011 IntervalLocks <> t:148 var
+R15009:15009 IntervalLocks <> e:154 var
+R15033:15036 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R15029:15031 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15019:15027 IntervalLocks <> en_client proj
+R15016:15016 IntervalLocks <> e:154 var
+R15032:15032 IntervalLocks <> c:149 var
+R15052:15055 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R15046:15049 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R15040:15044 IntervalLocks <> en_hi proj
+R15037:15037 IntervalLocks <> e:154 var
+R15050:15051 IntervalLocks <> lo:150 var
+R15058:15061 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R15056:15057 IntervalLocks <> hi:151 var
+R15065:15069 IntervalLocks <> en_lo proj
+R15062:15062 IntervalLocks <> e:154 var
+R15080:15082 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15078:15079 IntervalLocks <> t':152 var
+R15083:15085 Coq.Lists.List <> map def
+R15147:15147 IntervalLocks <> t:148 var
+binder 15092:15092 <> e:155
+R15100:15106 IntervalLocks <> matches def
+R15108:15108 IntervalLocks <> c:149 var
+R15110:15111 IntervalLocks <> lo:150 var
+R15113:15114 IntervalLocks <> hi:151 var
+R15116:15116 IntervalLocks <> e:155 var
+R15144:15144 IntervalLocks <> e:155 var
+R15123:15135 IntervalLocks <> set_exclusive def
+R15137:15137 IntervalLocks <> e:155 var
+R15189:15195 IntervalLocks <> upgrade def
+R15242:15245 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R15215:15221 Coq.Lists.List <> existsb def
+R15224:15230 IntervalLocks <> matches def
+R15246:15256 IntervalLocks <> sole_holder def
+R15242:15245 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R15215:15221 Coq.Lists.List <> existsb def
+R15224:15230 IntervalLocks <> matches def
+R15246:15256 IntervalLocks <> sole_holder def
+R15305:15313 Coq.Init.Datatypes <> andb_prop thm
+R15305:15313 Coq.Init.Datatypes <> andb_prop thm
+R15370:15383 Coq.Lists.List <> existsb_exists thm
+R15370:15383 Coq.Lists.List <> existsb_exists thm
+R15417:15428 IntervalLocks <> matches_spec thm
+R15417:15428 IntervalLocks <> matches_spec thm
+R15486:15501 IntervalLocks <> sole_holder_spec thm
+R15486:15501 IntervalLocks <> sole_holder_spec thm
+R15486:15501 IntervalLocks <> sole_holder_spec thm
+prf 15595:15614 <> upgrade_preserves_wf
+binder 15625:15625 <> t:156
+binder 15627:15627 <> c:157
+binder 15629:15630 <> lo:158
+binder 15632:15633 <> hi:159
+binder 15635:15636 <> t':160
+R15645:15648 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15641:15642 IntervalLocks <> wf def
+R15644:15644 IntervalLocks <> t:156 var
+R15676:15679 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R15666:15668 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15649:15655 IntervalLocks <> upgrade def
+R15657:15657 IntervalLocks <> t:156 var
+R15659:15659 IntervalLocks <> c:157 var
+R15661:15662 IntervalLocks <> lo:158 var
+R15664:15665 IntervalLocks <> hi:159 var
+R15669:15672 Coq.Init.Datatypes <> Some constr
+R15674:15675 IntervalLocks <> t':160 var
+R15680:15681 IntervalLocks <> wf def
+R15683:15684 IntervalLocks <> t':160 var
+R15740:15754 IntervalLocks <> upgrade_is_some thm
+R15740:15754 IntervalLocks <> upgrade_is_some thm
+R15802:15806 IntervalLocks <> entry rec
+binder 15798:15798 <> e:161
+R15814:15820 IntervalLocks <> matches def
+R15830:15830 IntervalLocks <> e:161 var
+R15858:15858 IntervalLocks <> e:161 var
+R15837:15849 IntervalLocks <> set_exclusive def
+R15851:15851 IntervalLocks <> e:161 var
+R15802:15806 IntervalLocks <> entry rec
+binder 15798:15798 <> e:162
+R15814:15820 IntervalLocks <> matches def
+R15830:15830 IntervalLocks <> e:162 var
+R15858:15858 IntervalLocks <> e:162 var
+R15837:15849 IntervalLocks <> set_exclusive def
+R15851:15851 IntervalLocks <> e:162 var
+binder 15891:15891 <> e:163
+R15911:15913 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15901:15909 IntervalLocks <> en_client proj
+R15897:15897 IntervalLocks <> e:163 var
+R15917:15925 IntervalLocks <> en_client proj
+R15914:15914 IntervalLocks <> e:163 var
+R15967:15973 IntervalLocks <> matches def
+binder 15891:15891 <> e:164
+R15911:15913 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R15901:15909 IntervalLocks <> en_client proj
+R15897:15897 IntervalLocks <> e:164 var
+R15917:15925 IntervalLocks <> en_client proj
+R15914:15914 IntervalLocks <> e:164 var
+R15967:15973 IntervalLocks <> matches def
+binder 16026:16026 <> e:165
+R16042:16044 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16036:16040 IntervalLocks <> en_lo proj
+R16032:16032 IntervalLocks <> e:165 var
+R16048:16052 IntervalLocks <> en_lo proj
+R16045:16045 IntervalLocks <> e:165 var
+R16094:16100 IntervalLocks <> matches def
+binder 16026:16026 <> e:166
+R16042:16044 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16036:16040 IntervalLocks <> en_lo proj
+R16032:16032 IntervalLocks <> e:166 var
+R16048:16052 IntervalLocks <> en_lo proj
+R16045:16045 IntervalLocks <> e:166 var
+R16094:16100 IntervalLocks <> matches def
+binder 16153:16153 <> e:167
+R16169:16171 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16163:16167 IntervalLocks <> en_hi proj
+R16159:16159 IntervalLocks <> e:167 var
+R16175:16179 IntervalLocks <> en_hi proj
+R16172:16172 IntervalLocks <> e:167 var
+R16221:16227 IntervalLocks <> matches def
+binder 16153:16153 <> e:168
+R16169:16171 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16163:16167 IntervalLocks <> en_hi proj
+R16159:16159 IntervalLocks <> e:168 var
+R16175:16179 IntervalLocks <> en_hi proj
+R16172:16172 IntervalLocks <> e:168 var
+R16221:16227 IntervalLocks <> matches def
+binder 16282:16283 <> e1:169
+binder 16285:16286 <> e2:170
+R16296:16299 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16289:16290 Coq.Lists.List <> In def
+R16292:16293 IntervalLocks <> e1:169 var
+R16307:16323 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16300:16301 Coq.Lists.List <> In def
+R16303:16304 IntervalLocks <> e2:170 var
+R16356:16372 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16338:16341 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R16328:16336 IntervalLocks <> en_client proj
+R16324:16325 IntervalLocks <> e1:169 var
+R16346:16354 IntervalLocks <> en_client proj
+R16342:16343 IntervalLocks <> e2:170 var
+R16396:16399 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16383:16385 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R16377:16381 IntervalLocks <> en_lo proj
+R16373:16374 IntervalLocks <> e1:169 var
+R16390:16394 IntervalLocks <> en_hi proj
+R16386:16387 IntervalLocks <> e2:170 var
+R16423:16439 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16410:16412 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R16404:16408 IntervalLocks <> en_lo proj
+R16400:16401 IntervalLocks <> e2:170 var
+R16417:16421 IntervalLocks <> en_hi proj
+R16413:16414 IntervalLocks <> e1:169 var
+R16461:16464 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16452:16454 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16444:16450 IntervalLocks <> en_mode proj
+R16440:16441 IntervalLocks <> e1:169 var
+R16455:16460 IntervalLocks <> Shared constr
+R16481:16483 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16473:16479 IntervalLocks <> en_mode proj
+R16468:16469 IntervalLocks <> e1:169 var
+R16484:16489 IntervalLocks <> Shared constr
+binder 16282:16283 <> e1:171
+binder 16285:16286 <> e2:172
+R16296:16299 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16289:16290 Coq.Lists.List <> In def
+R16292:16293 IntervalLocks <> e1:171 var
+R16307:16323 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16300:16301 Coq.Lists.List <> In def
+R16303:16304 IntervalLocks <> e2:172 var
+R16356:16372 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16338:16341 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R16328:16336 IntervalLocks <> en_client proj
+R16324:16325 IntervalLocks <> e1:171 var
+R16346:16354 IntervalLocks <> en_client proj
+R16342:16343 IntervalLocks <> e2:172 var
+R16396:16399 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16383:16385 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R16377:16381 IntervalLocks <> en_lo proj
+R16373:16374 IntervalLocks <> e1:171 var
+R16390:16394 IntervalLocks <> en_hi proj
+R16386:16387 IntervalLocks <> e2:172 var
+R16423:16439 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16410:16412 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R16404:16408 IntervalLocks <> en_lo proj
+R16400:16401 IntervalLocks <> e2:172 var
+R16417:16421 IntervalLocks <> en_hi proj
+R16413:16414 IntervalLocks <> e1:171 var
+R16461:16464 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R16452:16454 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16444:16450 IntervalLocks <> en_mode proj
+R16440:16441 IntervalLocks <> e1:171 var
+R16455:16460 IntervalLocks <> Shared constr
+R16481:16483 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R16473:16479 IntervalLocks <> en_mode proj
+R16468:16469 IntervalLocks <> e1:171 var
+R16484:16489 IntervalLocks <> Shared constr
+R16559:16565 IntervalLocks <> matches def
+R16559:16565 IntervalLocks <> matches def
+R16611:16622 IntervalLocks <> matches_spec thm
+R16611:16622 IntervalLocks <> matches_spec thm
+R16806:16815 Coq.Lists.List <> in_map_iff thm
+R16806:16815 Coq.Lists.List <> in_map_iff thm
+R16949:16958 Coq.Lists.List <> in_map_iff thm
+R16949:16958 Coq.Lists.List <> in_map_iff thm
+R17005:17014 Coq.Lists.List <> in_map_iff thm
+R17005:17014 Coq.Lists.List <> in_map_iff thm
+prf 17408:17423 <> upgrade_coverage
+binder 17434:17434 <> t:173
+binder 17436:17436 <> c:174
+binder 17438:17439 <> lo:175
+binder 17441:17442 <> hi:176
+binder 17444:17445 <> t':177
+binder 17447:17448 <> c':178
+binder 17450:17450 <> x:179
+R17482:17488 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17519:17519 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R17472:17474 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17455:17461 IntervalLocks <> upgrade def
+R17463:17463 IntervalLocks <> t:173 var
+R17465:17465 IntervalLocks <> c:174 var
+R17467:17468 IntervalLocks <> lo:175 var
+R17470:17471 IntervalLocks <> hi:176 var
+R17475:17478 Coq.Init.Datatypes <> Some constr
+R17480:17481 IntervalLocks <> t':177 var
+R17502:17506 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R17489:17493 IntervalLocks <> holds def
+R17495:17496 IntervalLocks <> t':177 var
+R17498:17499 IntervalLocks <> c':178 var
+R17501:17501 IntervalLocks <> x:179 var
+R17507:17511 IntervalLocks <> holds def
+R17513:17513 IntervalLocks <> t:173 var
+R17515:17516 IntervalLocks <> c':178 var
+R17518:17518 IntervalLocks <> x:179 var
+R17569:17583 IntervalLocks <> upgrade_is_some thm
+R17569:17583 IntervalLocks <> upgrade_is_some thm
+R17616:17620 IntervalLocks <> holds def
+R17643:17647 IntervalLocks <> entry rec
+binder 17639:17639 <> e:180
+R17655:17661 IntervalLocks <> matches def
+R17671:17671 IntervalLocks <> e:180 var
+R17699:17699 IntervalLocks <> e:180 var
+R17678:17690 IntervalLocks <> set_exclusive def
+R17692:17692 IntervalLocks <> e:180 var
+R17643:17647 IntervalLocks <> entry rec
+binder 17639:17639 <> e:181
+R17655:17661 IntervalLocks <> matches def
+R17671:17671 IntervalLocks <> e:181 var
+R17699:17699 IntervalLocks <> e:181 var
+R17678:17690 IntervalLocks <> set_exclusive def
+R17692:17692 IntervalLocks <> e:181 var
+binder 17725:17725 <> e:182
+R17761:17789 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R17745:17747 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17735:17743 IntervalLocks <> en_client proj
+R17731:17731 IntervalLocks <> e:182 var
+R17751:17759 IntervalLocks <> en_client proj
+R17748:17748 IntervalLocks <> e:182 var
+R17815:17843 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R17803:17805 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17797:17801 IntervalLocks <> en_lo proj
+R17793:17793 IntervalLocks <> e:182 var
+R17809:17813 IntervalLocks <> en_lo proj
+R17806:17806 IntervalLocks <> e:182 var
+R17857:17859 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17851:17855 IntervalLocks <> en_hi proj
+R17847:17847 IntervalLocks <> e:182 var
+R17863:17867 IntervalLocks <> en_hi proj
+R17860:17860 IntervalLocks <> e:182 var
+R17909:17915 IntervalLocks <> matches def
+binder 17725:17725 <> e:183
+R17761:17789 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R17745:17747 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17735:17743 IntervalLocks <> en_client proj
+R17731:17731 IntervalLocks <> e:183 var
+R17751:17759 IntervalLocks <> en_client proj
+R17748:17748 IntervalLocks <> e:183 var
+R17815:17843 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R17803:17805 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17797:17801 IntervalLocks <> en_lo proj
+R17793:17793 IntervalLocks <> e:183 var
+R17809:17813 IntervalLocks <> en_lo proj
+R17806:17806 IntervalLocks <> e:183 var
+R17857:17859 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R17851:17855 IntervalLocks <> en_hi proj
+R17847:17847 IntervalLocks <> e:183 var
+R17863:17867 IntervalLocks <> en_hi proj
+R17860:17860 IntervalLocks <> e:183 var
+R17909:17915 IntervalLocks <> matches def
+R17995:18004 Coq.Lists.List <> in_map_iff thm
+R17995:18004 Coq.Lists.List <> in_map_iff thm
+R18155:18160 IntervalLocks <> covers def
+R18252:18257 Coq.Lists.List <> in_map thm
+R18252:18257 Coq.Lists.List <> in_map thm
+R18366:18371 IntervalLocks <> covers def
+prf 18465:18481 <> upgrade_exclusive
+binder 18492:18492 <> t:184
+binder 18494:18494 <> c:185
+binder 18496:18497 <> lo:186
+binder 18499:18500 <> hi:187
+binder 18502:18503 <> t':188
+binder 18505:18505 <> x:189
+R18537:18542 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R18527:18529 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R18510:18516 IntervalLocks <> upgrade def
+R18518:18518 IntervalLocks <> t:184 var
+R18520:18520 IntervalLocks <> c:185 var
+R18522:18523 IntervalLocks <> lo:186 var
+R18525:18526 IntervalLocks <> hi:187 var
+R18530:18533 Coq.Init.Datatypes <> Some constr
+R18535:18536 IntervalLocks <> t':188 var
+R18555:18560 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R18545:18548 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R18550:18552 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R18543:18544 IntervalLocks <> lo:186 var
+R18549:18549 IntervalLocks <> x:189 var
+R18549:18549 IntervalLocks <> x:189 var
+R18553:18554 IntervalLocks <> hi:187 var
+R18561:18570 IntervalLocks <> holds_mode def
+R18572:18573 IntervalLocks <> t':188 var
+R18575:18575 IntervalLocks <> c:185 var
+R18577:18577 IntervalLocks <> x:189 var
+R18579:18587 IntervalLocks <> Exclusive constr
+R18637:18651 IntervalLocks <> upgrade_is_some thm
+R18637:18651 IntervalLocks <> upgrade_is_some thm
+R18738:18740 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R18720:18726 IntervalLocks <> matches def
+R18741:18744 Coq.Init.Datatypes <> true constr
+R18757:18768 IntervalLocks <> matches_spec thm
+R18738:18740 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R18720:18726 IntervalLocks <> matches def
+R18741:18744 Coq.Init.Datatypes <> true constr
+R18757:18768 IntervalLocks <> matches_spec thm
+R18788:18800 IntervalLocks <> set_exclusive def
+R18788:18800 IntervalLocks <> set_exclusive def
+R18844:18853 Coq.Lists.List <> in_map_iff thm
+R18844:18853 Coq.Lists.List <> in_map_iff thm
+R18946:18951 IntervalLocks <> covers def
+prf 19121:19144 <> upgrade_denied_unchanged
+binder 19155:19155 <> t:190
+binder 19157:19157 <> c:191
+binder 19159:19160 <> lo:192
+binder 19162:19163 <> hi:193
+R19192:19195 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19185:19187 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19168:19174 IntervalLocks <> upgrade def
+R19176:19176 IntervalLocks <> t:190 var
+R19178:19178 IntervalLocks <> c:191 var
+R19180:19181 IntervalLocks <> lo:192 var
+R19183:19184 IntervalLocks <> hi:193 var
+R19188:19191 Coq.Init.Datatypes <> None constr
+R19217:19219 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19196:19206 IntervalLocks <> req_upgrade def
+R19208:19208 IntervalLocks <> t:190 var
+R19210:19210 IntervalLocks <> c:191 var
+R19212:19213 IntervalLocks <> lo:192 var
+R19215:19216 IntervalLocks <> hi:193 var
+R19220:19220 IntervalLocks <> t:190 var
+R19259:19269 IntervalLocks <> req_upgrade def
+prf 19380:19403 <> upgrade_denied_preserves
+binder 19414:19414 <> t:194
+binder 19416:19416 <> c:195
+binder 19418:19419 <> lo:196
+binder 19421:19422 <> hi:197
+binder 19424:19425 <> c':198
+binder 19427:19427 <> x:199
+binder 19429:19429 <> m:200
+R19458:19464 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19530:19530 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19451:19453 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19434:19440 IntervalLocks <> upgrade def
+R19442:19442 IntervalLocks <> t:194 var
+R19444:19444 IntervalLocks <> c:195 var
+R19446:19447 IntervalLocks <> lo:196 var
+R19449:19450 IntervalLocks <> hi:197 var
+R19454:19457 Coq.Init.Datatypes <> None constr
+R19506:19510 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R19465:19474 IntervalLocks <> holds_mode def
+R19477:19487 IntervalLocks <> req_upgrade def
+R19489:19489 IntervalLocks <> t:194 var
+R19491:19491 IntervalLocks <> c:195 var
+R19493:19494 IntervalLocks <> lo:196 var
+R19496:19497 IntervalLocks <> hi:197 var
+R19500:19501 IntervalLocks <> c':198 var
+R19503:19503 IntervalLocks <> x:199 var
+R19505:19505 IntervalLocks <> m:200 var
+R19511:19520 IntervalLocks <> holds_mode def
+R19522:19522 IntervalLocks <> t:194 var
+R19524:19525 IntervalLocks <> c':198 var
+R19527:19527 IntervalLocks <> x:199 var
+R19529:19529 IntervalLocks <> m:200 var
+R19580:19603 IntervalLocks <> upgrade_denied_unchanged thm
+R19580:19603 IntervalLocks <> upgrade_denied_unchanged thm
+R19580:19603 IntervalLocks <> upgrade_denied_unchanged thm
+prf 19765:19791 <> upgrade_denied_holds_shared
+binder 19802:19802 <> t:201
+binder 19804:19804 <> c:202
+binder 19806:19807 <> lo:203
+binder 19809:19810 <> hi:204
+binder 19812:19812 <> x:205
+R19841:19846 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19834:19836 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R19817:19823 IntervalLocks <> upgrade def
+R19825:19825 IntervalLocks <> t:201 var
+R19827:19827 IntervalLocks <> c:202 var
+R19829:19830 IntervalLocks <> lo:203 var
+R19832:19833 IntervalLocks <> hi:204 var
+R19837:19840 Coq.Init.Datatypes <> None constr
+R19876:19881 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19847:19848 Coq.Lists.List <> In def
+R19875:19875 IntervalLocks <> t:201 var
+R19851:19857 IntervalLocks <> mkEntry constr
+R19859:19859 IntervalLocks <> c:202 var
+R19861:19862 IntervalLocks <> lo:203 var
+R19864:19865 IntervalLocks <> hi:204 var
+R19867:19872 IntervalLocks <> Shared constr
+R19894:19899 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R19884:19887 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R19889:19891 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R19882:19883 IntervalLocks <> lo:203 var
+R19888:19888 IntervalLocks <> x:205 var
+R19888:19888 IntervalLocks <> x:205 var
+R19892:19893 IntervalLocks <> hi:204 var
+R19900:19909 IntervalLocks <> holds_mode def
+R19912:19922 IntervalLocks <> req_upgrade def
+R19924:19924 IntervalLocks <> t:201 var
+R19926:19926 IntervalLocks <> c:202 var
+R19928:19929 IntervalLocks <> lo:203 var
+R19931:19932 IntervalLocks <> hi:204 var
+R19935:19935 IntervalLocks <> c:202 var
+R19937:19937 IntervalLocks <> x:205 var
+R19939:19944 IntervalLocks <> Shared constr
+R19995:20018 IntervalLocks <> upgrade_denied_unchanged thm
+R19995:20018 IntervalLocks <> upgrade_denied_unchanged thm
+R19995:20018 IntervalLocks <> upgrade_denied_unchanged thm
+R20042:20048 IntervalLocks <> mkEntry constr
+R20058:20063 IntervalLocks <> Shared constr
+R20042:20048 IntervalLocks <> mkEntry constr
+R20058:20063 IntervalLocks <> Shared constr
+prf 20210:20225 <> upgrade_none_iff
+binder 20236:20236 <> t:206
+binder 20238:20238 <> c:207
+binder 20240:20241 <> lo:208
+binder 20243:20244 <> hi:209
+R20273:20279 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R20266:20268 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R20249:20255 IntervalLocks <> upgrade def
+R20257:20257 IntervalLocks <> t:206 var
+R20259:20259 IntervalLocks <> c:207 var
+R20261:20262 IntervalLocks <> lo:208 var
+R20264:20265 IntervalLocks <> hi:209 var
+R20269:20272 Coq.Init.Datatypes <> None constr
+R20280:20280 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R20326:20333 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R20422:20422 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+binder 20288:20288 <> e:210
+R20297:20300 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R20291:20292 Coq.Lists.List <> In def
+R20296:20296 IntervalLocks <> t:206 var
+R20294:20294 IntervalLocks <> e:210 var
+R20318:20320 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R20301:20307 IntervalLocks <> matches def
+R20309:20309 IntervalLocks <> c:207 var
+R20311:20312 IntervalLocks <> lo:208 var
+R20314:20315 IntervalLocks <> hi:209 var
+R20317:20317 IntervalLocks <> e:210 var
+R20321:20325 Coq.Init.Datatypes <> false constr
+R20334:20340 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R20342:20343 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 20341:20341 <> e:211
+R20350:20353 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R20344:20345 Coq.Lists.List <> In def
+R20349:20349 IntervalLocks <> t:206 var
+R20347:20347 IntervalLocks <> e:211 var
+R20372:20381 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R20367:20370 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R20357:20365 IntervalLocks <> en_client proj
+R20354:20354 IntervalLocks <> e:211 var
+R20371:20371 IntervalLocks <> c:207 var
+R20415:20417 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R20382:20388 IntervalLocks <> overlap def
+R20390:20391 IntervalLocks <> lo:208 var
+R20393:20394 IntervalLocks <> hi:209 var
+R20399:20403 IntervalLocks <> en_lo proj
+R20396:20396 IntervalLocks <> e:211 var
+R20409:20413 IntervalLocks <> en_hi proj
+R20406:20406 IntervalLocks <> e:211 var
+R20418:20421 Coq.Init.Datatypes <> true constr
+R20459:20465 IntervalLocks <> upgrade def
+R20507:20510 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R20480:20486 Coq.Lists.List <> existsb def
+R20489:20495 IntervalLocks <> matches def
+R20511:20521 IntervalLocks <> sole_holder def
+R20507:20510 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R20480:20486 Coq.Lists.List <> existsb def
+R20489:20495 IntervalLocks <> matches def
+R20511:20521 IntervalLocks <> sole_holder def
+R20551:20559 Coq.Init.Datatypes <> andb_prop thm
+R20551:20559 Coq.Init.Datatypes <> andb_prop thm
+R20588:20601 Coq.Lists.List <> existsb_exists thm
+R20588:20601 Coq.Lists.List <> existsb_exists thm
+R20639:20654 IntervalLocks <> sole_holder_spec thm
+R20639:20654 IntervalLocks <> sole_holder_spec thm
+R20639:20654 IntervalLocks <> sole_holder_spec thm
+R20798:20809 IntervalLocks <> overlap_true thm
+R20798:20809 IntervalLocks <> overlap_true thm
+R20975:20988 Coq.Bool.Bool <> andb_false_iff thm
+R20975:20988 Coq.Bool.Bool <> andb_false_iff thm
+R21026:21030 Coq.Init.Logic <> proj1 thm
+R21033:21049 IntervalLocks <> existsb_false_iff thm
+R21026:21030 Coq.Init.Logic <> proj1 thm
+R21033:21049 IntervalLocks <> existsb_false_iff thm
+R21091:21095 Coq.Init.Logic <> proj1 thm
+R21098:21114 IntervalLocks <> forallb_false_iff thm
+R21091:21095 Coq.Init.Logic <> proj1 thm
+R21098:21114 IntervalLocks <> forallb_false_iff thm
+R21160:21172 Coq.Bool.Bool <> orb_false_iff thm
+R21160:21172 Coq.Bool.Bool <> orb_false_iff thm
+R21208:21218 Coq.Arith.PeanoNat Nat eqb_neq thm
+R21208:21218 Coq.Arith.PeanoNat Nat eqb_neq thm
+R21234:21247 Coq.Bool.Bool <> negb_false_iff thm
+R21234:21247 Coq.Bool.Bool <> negb_false_iff thm
+prf 21654:21664 <> subtract_in
+binder 21675:21676 <> lo:212
+binder 21678:21679 <> hi:213
+binder 21681:21681 <> e:214
+binder 21683:21684 <> e':215
+R21713:21718 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21689:21690 Coq.Lists.List <> In def
+R21696:21703 IntervalLocks <> subtract def
+R21705:21706 IntervalLocks <> lo:212 var
+R21708:21709 IntervalLocks <> hi:213 var
+R21711:21711 IntervalLocks <> e:214 var
+R21692:21693 IntervalLocks <> e':215 var
+R21749:21754 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R21733:21735 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21723:21731 IntervalLocks <> en_client proj
+R21719:21720 IntervalLocks <> e':215 var
+R21739:21747 IntervalLocks <> en_client proj
+R21736:21736 IntervalLocks <> e:214 var
+R21781:21786 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R21767:21769 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R21759:21765 IntervalLocks <> en_mode proj
+R21755:21756 IntervalLocks <> e':215 var
+R21773:21779 IntervalLocks <> en_mode proj
+R21770:21770 IntervalLocks <> e:214 var
+R21810:21815 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R21796:21799 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R21790:21794 IntervalLocks <> en_lo proj
+R21787:21787 IntervalLocks <> e:214 var
+R21804:21808 IntervalLocks <> en_lo proj
+R21800:21801 IntervalLocks <> e':215 var
+R21839:21845 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R21894:21894 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R21826:21829 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R21820:21824 IntervalLocks <> en_hi proj
+R21816:21817 IntervalLocks <> e':215 var
+R21833:21837 IntervalLocks <> en_hi proj
+R21830:21830 IntervalLocks <> e:214 var
+R21867:21870 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R21855:21857 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R21849:21853 IntervalLocks <> en_lo proj
+R21846:21846 IntervalLocks <> e:214 var
+R21861:21865 IntervalLocks <> en_hi proj
+R21858:21858 IntervalLocks <> e:214 var
+R21881:21883 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R21875:21879 IntervalLocks <> en_lo proj
+R21871:21872 IntervalLocks <> e':215 var
+R21888:21892 IntervalLocks <> en_hi proj
+R21884:21885 IntervalLocks <> e':215 var
+R21936:21943 IntervalLocks <> subtract def
+R21961:21969 Coq.Lists.List <> in_app_or thm
+R21961:21969 Coq.Lists.List <> in_app_or thm
+R22029:22032 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R22023:22027 IntervalLocks <> en_lo proj
+R22029:22032 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R22023:22027 IntervalLocks <> en_lo proj
+R22111:22120 Coq.Arith.PeanoNat Nat ltb_lt thm
+R22111:22120 Coq.Arith.PeanoNat Nat ltb_lt thm
+R22181:22184 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R22188:22192 IntervalLocks <> en_hi proj
+R22181:22184 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R22188:22192 IntervalLocks <> en_hi proj
+R22270:22279 Coq.Arith.PeanoNat Nat ltb_lt thm
+R22270:22279 Coq.Arith.PeanoNat Nat ltb_lt thm
+prf 22401:22422 <> subtract_piece_outside
+binder 22433:22434 <> lo:216
+binder 22436:22437 <> hi:217
+binder 22439:22439 <> e:218
+binder 22441:22442 <> e':219
+binder 22444:22444 <> x:220
+R22473:22476 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R22449:22450 Coq.Lists.List <> In def
+R22456:22463 IntervalLocks <> subtract def
+R22465:22466 IntervalLocks <> lo:216 var
+R22468:22469 IntervalLocks <> hi:217 var
+R22471:22471 IntervalLocks <> e:218 var
+R22452:22453 IntervalLocks <> e':219 var
+R22488:22491 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R22477:22482 IntervalLocks <> covers def
+R22484:22485 IntervalLocks <> e':219 var
+R22487:22487 IntervalLocks <> x:220 var
+R22492:22494 Coq.Init.Logic <> ::type_scope:'~'_x not
+R22507:22507 Coq.Init.Logic <> ::type_scope:'~'_x not
+R22497:22500 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R22502:22504 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R22495:22496 IntervalLocks <> lo:216 var
+R22501:22501 IntervalLocks <> x:220 var
+R22501:22501 IntervalLocks <> x:220 var
+R22505:22506 IntervalLocks <> hi:217 var
+R22568:22575 IntervalLocks <> subtract def
+R22591:22599 Coq.Lists.List <> in_app_or thm
+R22591:22599 Coq.Lists.List <> in_app_or thm
+R22659:22662 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R22653:22657 IntervalLocks <> en_lo proj
+R22659:22662 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R22653:22657 IntervalLocks <> en_lo proj
+R22741:22750 Coq.Arith.PeanoNat Nat ltb_lt thm
+R22741:22750 Coq.Arith.PeanoNat Nat ltb_lt thm
+R22770:22775 IntervalLocks <> covers def
+R22822:22825 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R22829:22833 IntervalLocks <> en_hi proj
+R22822:22825 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R22829:22833 IntervalLocks <> en_hi proj
+R22911:22920 Coq.Arith.PeanoNat Nat ltb_lt thm
+R22911:22920 Coq.Arith.PeanoNat Nat ltb_lt thm
+R22940:22945 IntervalLocks <> covers def
+prf 23076:23089 <> subtract_cover
+binder 23100:23101 <> lo:221
+binder 23103:23104 <> hi:222
+binder 23106:23106 <> e:223
+binder 23108:23108 <> x:224
+R23120:23125 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R23115:23117 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R23113:23114 IntervalLocks <> lo:221 var
+R23118:23119 IntervalLocks <> hi:222 var
+R23126:23126 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R23177:23185 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R23216:23216 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R23127:23133 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R23136:23137 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 23134:23135 <> e':225
+R23162:23165 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R23138:23139 Coq.Lists.List <> In def
+R23145:23152 IntervalLocks <> subtract def
+R23154:23155 IntervalLocks <> lo:221 var
+R23157:23158 IntervalLocks <> hi:222 var
+R23160:23160 IntervalLocks <> e:223 var
+R23141:23142 IntervalLocks <> e':225 var
+R23166:23171 IntervalLocks <> covers def
+R23173:23174 IntervalLocks <> e':225 var
+R23176:23176 IntervalLocks <> x:224 var
+R23196:23199 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R23186:23191 IntervalLocks <> covers def
+R23193:23193 IntervalLocks <> e:223 var
+R23195:23195 IntervalLocks <> x:224 var
+R23200:23202 Coq.Init.Logic <> ::type_scope:'~'_x not
+R23215:23215 Coq.Init.Logic <> ::type_scope:'~'_x not
+R23205:23208 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R23210:23212 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R23203:23204 IntervalLocks <> lo:221 var
+R23209:23209 IntervalLocks <> x:224 var
+R23209:23209 IntervalLocks <> x:224 var
+R23213:23214 IntervalLocks <> hi:222 var
+R23327:23337 IntervalLocks <> subtract_in thm
+R23327:23337 IntervalLocks <> subtract_in thm
+R23402:23407 IntervalLocks <> covers def
+R23433:23454 IntervalLocks <> subtract_piece_outside thm
+R23433:23454 IntervalLocks <> subtract_piece_outside thm
+R23506:23509 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R23501:23503 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R23512:23515 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R23506:23509 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R23501:23503 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R23512:23515 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R23570:23572 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23564:23567 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R23558:23562 IntervalLocks <> en_lo proj
+R23573:23576 Coq.Init.Datatypes <> true constr
+R23597:23606 Coq.Arith.PeanoNat Nat ltb_lt thm
+R23616:23621 IntervalLocks <> covers def
+R23570:23572 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23564:23567 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R23558:23562 IntervalLocks <> en_lo proj
+R23573:23576 Coq.Init.Datatypes <> true constr
+R23597:23606 Coq.Arith.PeanoNat Nat ltb_lt thm
+R23652:23658 IntervalLocks <> mkEntry constr
+R23663:23671 IntervalLocks <> en_client proj
+R23677:23681 IntervalLocks <> en_lo proj
+R23685:23687 Coq.Init.Peano <> min abbrev
+R23692:23696 IntervalLocks <> en_hi proj
+R23706:23712 IntervalLocks <> en_mode proj
+R23652:23658 IntervalLocks <> mkEntry constr
+R23663:23671 IntervalLocks <> en_client proj
+R23677:23681 IntervalLocks <> en_lo proj
+R23685:23687 Coq.Init.Peano <> min abbrev
+R23692:23696 IntervalLocks <> en_hi proj
+R23706:23712 IntervalLocks <> en_mode proj
+R23745:23752 IntervalLocks <> subtract def
+R23773:23781 Coq.Lists.List <> in_or_app thm
+R23773:23781 Coq.Lists.List <> in_or_app thm
+R23818:23823 IntervalLocks <> covers def
+R23882:23884 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23869:23872 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R23876:23880 IntervalLocks <> en_hi proj
+R23885:23888 Coq.Init.Datatypes <> true constr
+R23909:23918 Coq.Arith.PeanoNat Nat ltb_lt thm
+R23928:23933 IntervalLocks <> covers def
+R23882:23884 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R23869:23872 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R23876:23880 IntervalLocks <> en_hi proj
+R23885:23888 Coq.Init.Datatypes <> true constr
+R23909:23918 Coq.Arith.PeanoNat Nat ltb_lt thm
+R23964:23970 IntervalLocks <> mkEntry constr
+R23975:23983 IntervalLocks <> en_client proj
+R23987:23989 Coq.Init.Peano <> max abbrev
+R23994:23998 IntervalLocks <> en_lo proj
+R24008:24012 IntervalLocks <> en_hi proj
+R24018:24024 IntervalLocks <> en_mode proj
+R23964:23970 IntervalLocks <> mkEntry constr
+R23975:23983 IntervalLocks <> en_client proj
+R23987:23989 Coq.Init.Peano <> max abbrev
+R23994:23998 IntervalLocks <> en_lo proj
+R24008:24012 IntervalLocks <> en_hi proj
+R24018:24024 IntervalLocks <> en_mode proj
+R24057:24064 IntervalLocks <> subtract def
+R24085:24093 Coq.Lists.List <> in_or_app thm
+R24085:24093 Coq.Lists.List <> in_or_app thm
+R24131:24136 IntervalLocks <> covers def
+prf 24244:24256 <> release_in_lt
+binder 24267:24267 <> t:226
+binder 24269:24269 <> c:227
+binder 24271:24272 <> lo:228
+binder 24274:24275 <> hi:229
+binder 24277:24278 <> e':230
+R24290:24295 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24285:24287 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R24283:24284 IntervalLocks <> lo:228 var
+R24288:24289 IntervalLocks <> hi:229 var
+R24321:24326 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24296:24297 Coq.Lists.List <> In def
+R24303:24309 IntervalLocks <> release def
+R24311:24311 IntervalLocks <> t:226 var
+R24313:24313 IntervalLocks <> c:227 var
+R24315:24316 IntervalLocks <> lo:228 var
+R24318:24319 IntervalLocks <> hi:229 var
+R24299:24300 IntervalLocks <> e':230 var
+R24327:24333 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R24335:24336 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 24334:24334 <> e:231
+R24343:24351 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R24438:24438 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R24337:24338 Coq.Lists.List <> In def
+R24342:24342 IntervalLocks <> t:226 var
+R24340:24340 IntervalLocks <> e:231 var
+R24352:24352 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R24398:24408 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R24437:24437 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R24370:24373 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R24366:24368 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24356:24364 IntervalLocks <> en_client proj
+R24353:24353 IntervalLocks <> e:231 var
+R24369:24369 IntervalLocks <> c:227 var
+R24374:24375 Coq.Lists.List <> In def
+R24381:24388 IntervalLocks <> subtract def
+R24390:24391 IntervalLocks <> lo:228 var
+R24393:24394 IntervalLocks <> hi:229 var
+R24396:24396 IntervalLocks <> e:231 var
+R24377:24378 IntervalLocks <> e':230 var
+R24427:24430 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R24422:24425 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R24412:24420 IntervalLocks <> en_client proj
+R24409:24409 IntervalLocks <> e:231 var
+R24426:24426 IntervalLocks <> c:227 var
+R24433:24435 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24431:24432 IntervalLocks <> e':230 var
+R24436:24436 IntervalLocks <> e:231 var
+R24486:24492 IntervalLocks <> release def
+R24516:24519 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R24539:24548 Coq.Arith.PeanoNat Nat ltb_ge thm
+R24516:24519 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R24539:24548 Coq.Arith.PeanoNat Nat ltb_ge thm
+R24570:24580 Coq.Lists.List <> in_flat_map thm
+R24570:24580 Coq.Lists.List <> in_flat_map thm
+R24651:24657 Coq.Arith.PeanoNat Nat eqb def
+R24664:24672 IntervalLocks <> en_client proj
+R24651:24657 Coq.Arith.PeanoNat Nat eqb def
+R24664:24672 IntervalLocks <> en_client proj
+R24694:24703 Coq.Arith.PeanoNat Nat eqb_eq thm
+R24694:24703 Coq.Arith.PeanoNat Nat eqb_eq thm
+R24758:24768 Coq.Arith.PeanoNat Nat eqb_neq thm
+R24758:24768 Coq.Arith.PeanoNat Nat eqb_neq thm
+prf 24879:24892 <> release_in_rev
+binder 24903:24903 <> t:232
+binder 24905:24905 <> c:233
+binder 24907:24908 <> lo:234
+binder 24910:24911 <> hi:235
+binder 24913:24913 <> e:236
+binder 24915:24916 <> e':237
+R24928:24933 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24923:24925 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R24921:24922 IntervalLocks <> lo:234 var
+R24926:24927 IntervalLocks <> hi:235 var
+R24940:24945 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24934:24935 Coq.Lists.List <> In def
+R24939:24939 IntervalLocks <> t:232 var
+R24937:24937 IntervalLocks <> e:236 var
+R25029:25034 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R24946:24946 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R24992:24999 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R25028:25028 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R24964:24967 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R24960:24962 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R24950:24958 IntervalLocks <> en_client proj
+R24947:24947 IntervalLocks <> e:236 var
+R24963:24963 IntervalLocks <> c:233 var
+R24968:24969 Coq.Lists.List <> In def
+R24975:24982 IntervalLocks <> subtract def
+R24984:24985 IntervalLocks <> lo:234 var
+R24987:24988 IntervalLocks <> hi:235 var
+R24990:24990 IntervalLocks <> e:236 var
+R24971:24972 IntervalLocks <> e':237 var
+R25018:25021 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R25013:25016 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R25003:25011 IntervalLocks <> en_client proj
+R25000:25000 IntervalLocks <> e:236 var
+R25017:25017 IntervalLocks <> c:233 var
+R25024:25026 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25022:25023 IntervalLocks <> e':237 var
+R25027:25027 IntervalLocks <> e:236 var
+R25035:25036 Coq.Lists.List <> In def
+R25042:25048 IntervalLocks <> release def
+R25050:25050 IntervalLocks <> t:232 var
+R25052:25052 IntervalLocks <> c:233 var
+R25054:25055 IntervalLocks <> lo:234 var
+R25057:25058 IntervalLocks <> hi:235 var
+R25038:25039 IntervalLocks <> e':237 var
+R25114:25120 IntervalLocks <> release def
+R25137:25140 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R25160:25169 Coq.Arith.PeanoNat Nat ltb_ge thm
+R25137:25140 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R25160:25169 Coq.Arith.PeanoNat Nat ltb_ge thm
+R25191:25201 Coq.Lists.List <> in_flat_map thm
+R25191:25201 Coq.Lists.List <> in_flat_map thm
+R25247:25253 Coq.Arith.PeanoNat Nat eqb def
+R25260:25268 IntervalLocks <> en_client proj
+R25247:25253 Coq.Arith.PeanoNat Nat eqb def
+R25260:25268 IntervalLocks <> en_client proj
+R25290:25299 Coq.Arith.PeanoNat Nat eqb_eq thm
+R25290:25299 Coq.Arith.PeanoNat Nat eqb_eq thm
+R25386:25396 Coq.Arith.PeanoNat Nat eqb_neq thm
+R25386:25396 Coq.Arith.PeanoNat Nat eqb_neq thm
+prf 25655:25668 <> release_parent
+binder 25679:25679 <> t:238
+binder 25681:25681 <> c:239
+binder 25683:25684 <> lo:240
+binder 25686:25687 <> hi:241
+binder 25689:25690 <> e':242
+R25702:25707 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25697:25699 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R25695:25696 IntervalLocks <> lo:240 var
+R25700:25701 IntervalLocks <> hi:241 var
+R25733:25738 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25708:25709 Coq.Lists.List <> In def
+R25715:25721 IntervalLocks <> release def
+R25723:25723 IntervalLocks <> t:238 var
+R25725:25725 IntervalLocks <> c:239 var
+R25727:25728 IntervalLocks <> lo:240 var
+R25730:25731 IntervalLocks <> hi:241 var
+R25711:25712 IntervalLocks <> e':242 var
+R25739:25745 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R25747:25748 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 25746:25746 <> e:243
+R25755:25762 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R25749:25750 Coq.Lists.List <> In def
+R25754:25754 IntervalLocks <> t:238 var
+R25752:25752 IntervalLocks <> e:243 var
+R25793:25800 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R25777:25779 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25767:25775 IntervalLocks <> en_client proj
+R25763:25764 IntervalLocks <> e':242 var
+R25783:25791 IntervalLocks <> en_client proj
+R25780:25780 IntervalLocks <> e:243 var
+R25827:25834 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R25813:25815 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R25805:25811 IntervalLocks <> en_mode proj
+R25801:25802 IntervalLocks <> e':242 var
+R25819:25825 IntervalLocks <> en_mode proj
+R25816:25816 IntervalLocks <> e:243 var
+R25858:25865 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R25844:25847 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R25838:25842 IntervalLocks <> en_lo proj
+R25835:25835 IntervalLocks <> e:243 var
+R25852:25856 IntervalLocks <> en_lo proj
+R25848:25849 IntervalLocks <> e':242 var
+R25889:25897 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R25946:25946 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R25876:25879 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R25870:25874 IntervalLocks <> en_hi proj
+R25866:25867 IntervalLocks <> e':242 var
+R25883:25887 IntervalLocks <> en_hi proj
+R25880:25880 IntervalLocks <> e:243 var
+R25919:25922 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R25907:25909 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R25901:25905 IntervalLocks <> en_lo proj
+R25898:25898 IntervalLocks <> e:243 var
+R25913:25917 IntervalLocks <> en_hi proj
+R25910:25910 IntervalLocks <> e:243 var
+R25933:25935 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R25927:25931 IntervalLocks <> en_lo proj
+R25923:25924 IntervalLocks <> e':242 var
+R25940:25944 IntervalLocks <> en_hi proj
+R25936:25937 IntervalLocks <> e':242 var
+R25995:26007 IntervalLocks <> release_in_lt thm
+R25995:26007 IntervalLocks <> release_in_lt thm
+R26093:26103 IntervalLocks <> subtract_in thm
+R26093:26103 IntervalLocks <> subtract_in thm
+prf 26424:26443 <> release_preserves_wf
+binder 26454:26454 <> t:244
+binder 26456:26456 <> c:245
+binder 26458:26459 <> lo:246
+binder 26461:26462 <> hi:247
+R26471:26474 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R26467:26468 IntervalLocks <> wf def
+R26470:26470 IntervalLocks <> t:244 var
+R26475:26476 IntervalLocks <> wf def
+R26479:26485 IntervalLocks <> release def
+R26487:26487 IntervalLocks <> t:244 var
+R26489:26489 IntervalLocks <> c:245 var
+R26491:26492 IntervalLocks <> lo:246 var
+R26494:26495 IntervalLocks <> hi:247 var
+R26549:26554 Coq.Arith.Compare_dec <> lt_dec thm
+R26549:26554 Coq.Arith.Compare_dec <> lt_dec thm
+R26612:26614 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R26595:26601 IntervalLocks <> release def
+R26612:26614 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R26595:26601 IntervalLocks <> release def
+R26635:26641 IntervalLocks <> release def
+R26656:26659 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R26656:26659 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R26689:26698 Coq.Arith.PeanoNat Nat ltb_lt thm
+R26689:26698 Coq.Arith.PeanoNat Nat ltb_lt thm
+R26819:26832 IntervalLocks <> release_parent thm
+R26819:26832 IntervalLocks <> release_parent thm
+R26968:26981 IntervalLocks <> release_parent thm
+R26968:26981 IntervalLocks <> release_parent thm
+R27064:27077 IntervalLocks <> release_parent thm
+R27064:27077 IntervalLocks <> release_parent thm
+R27181:27184 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R27171:27179 IntervalLocks <> en_client proj
+R27189:27197 IntervalLocks <> en_client proj
+R27181:27184 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R27171:27179 IntervalLocks <> en_client proj
+R27189:27197 IntervalLocks <> en_client proj
+R27244:27246 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R27238:27242 IntervalLocks <> en_lo proj
+R27251:27255 IntervalLocks <> en_hi proj
+R27244:27246 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R27238:27242 IntervalLocks <> en_lo proj
+R27251:27255 IntervalLocks <> en_hi proj
+R27295:27297 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R27289:27293 IntervalLocks <> en_lo proj
+R27302:27306 IntervalLocks <> en_hi proj
+R27295:27297 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R27289:27293 IntervalLocks <> en_lo proj
+R27302:27306 IntervalLocks <> en_hi proj
+prf 27459:27477 <> release_empty_range
+binder 27488:27488 <> t:248
+binder 27490:27490 <> c:249
+binder 27492:27493 <> lo:250
+binder 27495:27496 <> hi:251
+R27510:27513 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R27501:27502 Coq.Init.Logic <> ::type_scope:'~'_x not
+R27505:27507 Coq.Init.Peano <> ::nat_scope:x_'<'_x not
+R27503:27504 IntervalLocks <> lo:250 var
+R27508:27509 IntervalLocks <> hi:251 var
+R27531:27533 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R27514:27520 IntervalLocks <> release def
+R27522:27522 IntervalLocks <> t:248 var
+R27524:27524 IntervalLocks <> c:249 var
+R27526:27527 IntervalLocks <> lo:250 var
+R27529:27530 IntervalLocks <> hi:251 var
+R27534:27534 IntervalLocks <> t:248 var
+R27573:27579 IntervalLocks <> release def
+R27596:27599 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R27596:27599 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R27635:27644 Coq.Arith.PeanoNat Nat ltb_lt thm
+R27635:27644 Coq.Arith.PeanoNat Nat ltb_lt thm
+prf 28087:28104 <> release_holds_mode
+binder 28115:28115 <> t:252
+binder 28117:28117 <> c:253
+binder 28119:28120 <> lo:254
+binder 28122:28123 <> hi:255
+binder 28125:28126 <> c':256
+binder 28128:28128 <> x:257
+binder 28130:28130 <> m:258
+R28172:28178 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R28135:28144 IntervalLocks <> holds_mode def
+R28147:28153 IntervalLocks <> release def
+R28155:28155 IntervalLocks <> t:252 var
+R28157:28157 IntervalLocks <> c:253 var
+R28159:28160 IntervalLocks <> lo:254 var
+R28162:28163 IntervalLocks <> hi:255 var
+R28166:28167 IntervalLocks <> c':256 var
+R28169:28169 IntervalLocks <> x:257 var
+R28171:28171 IntervalLocks <> m:258 var
+R28198:28202 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R28230:28230 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R28179:28188 IntervalLocks <> holds_mode def
+R28190:28190 IntervalLocks <> t:252 var
+R28192:28193 IntervalLocks <> c':256 var
+R28195:28195 IntervalLocks <> x:257 var
+R28197:28197 IntervalLocks <> m:258 var
+R28210:28213 Coq.Init.Logic <> ::type_scope:x_'\/'_x not
+R28205:28208 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R28203:28204 IntervalLocks <> c':256 var
+R28209:28209 IntervalLocks <> c:253 var
+R28214:28216 Coq.Init.Logic <> ::type_scope:'~'_x not
+R28229:28229 Coq.Init.Logic <> ::type_scope:'~'_x not
+R28219:28222 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R28224:28226 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R28217:28218 IntervalLocks <> lo:254 var
+R28223:28223 IntervalLocks <> x:257 var
+R28223:28223 IntervalLocks <> x:257 var
+R28227:28228 IntervalLocks <> hi:255 var
+R28279:28284 Coq.Arith.Compare_dec <> lt_dec thm
+R28279:28284 Coq.Arith.Compare_dec <> lt_dec thm
+R28319:28337 IntervalLocks <> release_empty_range thm
+R28319:28337 IntervalLocks <> release_empty_range thm
+R28319:28337 IntervalLocks <> release_empty_range thm
+R28500:28512 IntervalLocks <> release_in_lt thm
+R28500:28512 IntervalLocks <> release_in_lt thm
+R28637:28647 IntervalLocks <> subtract_in thm
+R28637:28647 IntervalLocks <> subtract_in thm
+R28716:28721 IntervalLocks <> covers def
+R28739:28744 IntervalLocks <> covers def
+R28716:28721 IntervalLocks <> covers def
+R28779:28781 Coq.Init.Logic <> ::type_scope:'~'_x not
+R28794:28794 Coq.Init.Logic <> ::type_scope:'~'_x not
+R28784:28787 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R28789:28791 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R28808:28829 IntervalLocks <> subtract_piece_outside thm
+R28779:28781 Coq.Init.Logic <> ::type_scope:'~'_x not
+R28794:28794 Coq.Init.Logic <> ::type_scope:'~'_x not
+R28784:28787 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R28789:28791 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R28808:28829 IntervalLocks <> subtract_piece_outside thm
+R29116:29125 Coq.Arith.PeanoNat Nat eq_dec thm
+R29130:29138 IntervalLocks <> en_client proj
+R29116:29125 Coq.Arith.PeanoNat Nat eq_dec thm
+R29130:29138 IntervalLocks <> en_client proj
+R29224:29228 Coq.Init.Logic <> proj2 thm
+R29260:29263 Coq.Init.Logic <> conj constr
+R29231:29244 IntervalLocks <> subtract_cover thm
+R29224:29228 Coq.Init.Logic <> proj2 thm
+R29260:29263 Coq.Init.Logic <> conj constr
+R29231:29244 IntervalLocks <> subtract_cover thm
+R29355:29365 IntervalLocks <> subtract_in thm
+R29355:29365 IntervalLocks <> subtract_in thm
+R29453:29466 IntervalLocks <> release_in_rev thm
+R29453:29466 IntervalLocks <> release_in_rev thm
+R29624:29637 IntervalLocks <> release_in_rev thm
+R29624:29637 IntervalLocks <> release_in_rev thm
+prf 29801:29812 <> release_self
+binder 29823:29823 <> t:259
+binder 29825:29825 <> c:260
+binder 29827:29828 <> lo:261
+binder 29830:29831 <> hi:262
+binder 29833:29833 <> x:263
+R29867:29871 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R29838:29842 IntervalLocks <> holds def
+R29845:29851 IntervalLocks <> release def
+R29853:29853 IntervalLocks <> t:259 var
+R29855:29855 IntervalLocks <> c:260 var
+R29857:29858 IntervalLocks <> lo:261 var
+R29860:29861 IntervalLocks <> hi:262 var
+R29864:29864 IntervalLocks <> c:260 var
+R29866:29866 IntervalLocks <> x:263 var
+R29883:29886 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R29872:29876 IntervalLocks <> holds def
+R29878:29878 IntervalLocks <> t:259 var
+R29880:29880 IntervalLocks <> c:260 var
+R29882:29882 IntervalLocks <> x:263 var
+R29887:29889 Coq.Init.Logic <> ::type_scope:'~'_x not
+R29902:29902 Coq.Init.Logic <> ::type_scope:'~'_x not
+R29892:29895 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R29897:29899 Coq.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R29890:29891 IntervalLocks <> lo:261 var
+R29896:29896 IntervalLocks <> x:263 var
+R29896:29896 IntervalLocks <> x:263 var
+R29900:29901 IntervalLocks <> hi:262 var
+R29943:29959 IntervalLocks <> holds_mode_exists thm
+R29943:29959 IntervalLocks <> holds_mode_exists thm
+R29943:29959 IntervalLocks <> holds_mode_exists thm
+R29943:29959 IntervalLocks <> holds_mode_exists thm
+R29943:29959 IntervalLocks <> holds_mode_exists thm
+R30002:30006 Coq.Init.Logic <> proj1 thm
+R30009:30026 IntervalLocks <> release_holds_mode thm
+R30002:30006 Coq.Init.Logic <> proj1 thm
+R30009:30026 IntervalLocks <> release_holds_mode thm
+R30202:30206 Coq.Init.Logic <> proj2 thm
+R30209:30226 IntervalLocks <> release_holds_mode thm
+R30202:30206 Coq.Init.Logic <> proj2 thm
+R30209:30226 IntervalLocks <> release_holds_mode thm
+prf 30363:30375 <> release_other
+binder 30386:30386 <> t:264
+binder 30388:30388 <> c:265
+binder 30390:30391 <> lo:266
+binder 30393:30394 <> hi:267
+binder 30396:30397 <> c':268
+binder 30399:30399 <> x:269
+R30411:30415 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R30463:30463 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R30406:30409 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R30404:30405 IntervalLocks <> c':268 var
+R30410:30410 IntervalLocks <> c:265 var
+R30446:30450 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R30416:30420 IntervalLocks <> holds def
+R30423:30429 IntervalLocks <> release def
+R30431:30431 IntervalLocks <> t:264 var
+R30433:30433 IntervalLocks <> c:265 var
+R30435:30436 IntervalLocks <> lo:266 var
+R30438:30439 IntervalLocks <> hi:267 var
+R30442:30443 IntervalLocks <> c':268 var
+R30445:30445 IntervalLocks <> x:269 var
+R30451:30455 IntervalLocks <> holds def
+R30457:30457 IntervalLocks <> t:264 var
+R30459:30460 IntervalLocks <> c':268 var
+R30462:30462 IntervalLocks <> x:269 var
+R30511:30527 IntervalLocks <> holds_mode_exists thm
+R30511:30527 IntervalLocks <> holds_mode_exists thm
+R30511:30527 IntervalLocks <> holds_mode_exists thm
+R30511:30527 IntervalLocks <> holds_mode_exists thm
+R30511:30527 IntervalLocks <> holds_mode_exists thm
+R30570:30574 Coq.Init.Logic <> proj1 thm
+R30577:30594 IntervalLocks <> release_holds_mode thm
+R30570:30574 Coq.Init.Logic <> proj1 thm
+R30577:30594 IntervalLocks <> release_holds_mode thm
+R30692:30696 Coq.Init.Logic <> proj2 thm
+R30699:30716 IntervalLocks <> release_holds_mode thm
+R30692:30696 Coq.Init.Logic <> proj2 thm
+R30699:30716 IntervalLocks <> release_holds_mode thm
+prf 30841:30867 <> release_keeps_other_entries
+binder 30878:30878 <> t:270
+binder 30880:30880 <> c:271
+binder 30882:30883 <> lo:272
+binder 30885:30886 <> hi:273
+binder 30888:30888 <> e:274
+R30899:30902 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R30893:30894 Coq.Lists.List <> In def
+R30898:30898 IntervalLocks <> t:270 var
+R30896:30896 IntervalLocks <> e:274 var
+R30921:30924 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R30916:30919 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R30906:30914 IntervalLocks <> en_client proj
+R30903:30903 IntervalLocks <> e:274 var
+R30920:30920 IntervalLocks <> c:271 var
+R30925:30926 Coq.Lists.List <> In def
+R30931:30937 IntervalLocks <> release def
+R30939:30939 IntervalLocks <> t:270 var
+R30941:30941 IntervalLocks <> c:271 var
+R30943:30944 IntervalLocks <> lo:272 var
+R30946:30947 IntervalLocks <> hi:273 var
+R30928:30928 IntervalLocks <> e:274 var
+R30995:31001 IntervalLocks <> release def
+R31018:31021 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R31018:31021 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R31055:31065 Coq.Lists.List <> in_flat_map thm
+R31055:31065 Coq.Lists.List <> in_flat_map thm
+R31111:31117 Coq.Arith.PeanoNat Nat eqb def
+R31124:31132 IntervalLocks <> en_client proj
+R31111:31117 Coq.Arith.PeanoNat Nat eqb def
+R31124:31132 IntervalLocks <> en_client proj
+R31154:31163 Coq.Arith.PeanoNat Nat eqb_eq thm
+R31154:31163 Coq.Arith.PeanoNat Nat eqb_eq thm
+prf 31293:31319 <> release_only_removes_client
+binder 31330:31330 <> t:275
+binder 31332:31332 <> c:276
+binder 31334:31335 <> lo:277
+binder 31337:31338 <> hi:278
+binder 31340:31341 <> e':279
+R31371:31374 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R31346:31347 Coq.Lists.List <> In def
+R31353:31359 IntervalLocks <> release def
+R31361:31361 IntervalLocks <> t:275 var
+R31363:31363 IntervalLocks <> c:276 var
+R31365:31366 IntervalLocks <> lo:277 var
+R31368:31369 IntervalLocks <> hi:278 var
+R31349:31350 IntervalLocks <> e':279 var
+R31394:31397 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R31389:31392 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R31379:31387 IntervalLocks <> en_client proj
+R31375:31376 IntervalLocks <> e':279 var
+R31393:31393 IntervalLocks <> c:276 var
+R31398:31399 Coq.Lists.List <> In def
+R31404:31404 IntervalLocks <> t:275 var
+R31401:31402 IntervalLocks <> e':279 var
+R31452:31458 IntervalLocks <> release def
+R31482:31485 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R31482:31485 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R31519:31529 Coq.Lists.List <> in_flat_map thm
+R31519:31529 Coq.Lists.List <> in_flat_map thm
+R31567:31573 Coq.Arith.PeanoNat Nat eqb def
+R31580:31588 IntervalLocks <> en_client proj
+R31567:31573 Coq.Arith.PeanoNat Nat eqb def
+R31580:31588 IntervalLocks <> en_client proj
+R31610:31619 Coq.Arith.PeanoNat Nat eqb_eq thm
+R31610:31619 Coq.Arith.PeanoNat Nat eqb_eq thm
+R31638:31648 IntervalLocks <> subtract_in thm
+R31638:31648 IntervalLocks <> subtract_in thm
+prf 31930:31948 <> release_entries_sub
+binder 31959:31959 <> t:280
+binder 31961:31961 <> c:281
+binder 31963:31964 <> lo:282
+binder 31966:31967 <> hi:283
+binder 31969:31970 <> e':284
+R32000:32005 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R31975:31976 Coq.Lists.List <> In def
+R31982:31988 IntervalLocks <> release def
+R31990:31990 IntervalLocks <> t:280 var
+R31992:31992 IntervalLocks <> c:281 var
+R31994:31995 IntervalLocks <> lo:282 var
+R31997:31998 IntervalLocks <> hi:283 var
+R31978:31979 IntervalLocks <> e':284 var
+R32006:32012 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R32014:32015 Coq.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 32013:32013 <> e:285
+R32022:32025 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R32016:32017 Coq.Lists.List <> In def
+R32021:32021 IntervalLocks <> t:280 var
+R32019:32019 IntervalLocks <> e:285 var
+R32056:32059 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R32040:32042 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R32030:32038 IntervalLocks <> en_client proj
+R32026:32027 IntervalLocks <> e':284 var
+R32046:32054 IntervalLocks <> en_client proj
+R32043:32043 IntervalLocks <> e:285 var
+R32086:32101 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R32072:32074 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R32064:32070 IntervalLocks <> en_mode proj
+R32060:32061 IntervalLocks <> e':284 var
+R32078:32084 IntervalLocks <> en_mode proj
+R32075:32075 IntervalLocks <> e:285 var
+R32125:32128 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R32111:32114 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R32105:32109 IntervalLocks <> en_lo proj
+R32102:32102 IntervalLocks <> e:285 var
+R32119:32123 IntervalLocks <> en_lo proj
+R32115:32116 IntervalLocks <> e':284 var
+R32139:32142 Coq.Init.Peano <> ::nat_scope:x_'<='_x not
+R32133:32137 IntervalLocks <> en_hi proj
+R32129:32130 IntervalLocks <> e':284 var
+R32146:32150 IntervalLocks <> en_hi proj
+R32143:32143 IntervalLocks <> e:285 var
+R32200:32205 Coq.Arith.Compare_dec <> lt_dec thm
+R32200:32205 Coq.Arith.Compare_dec <> lt_dec thm
+R32240:32258 IntervalLocks <> release_empty_range thm
+R32240:32258 IntervalLocks <> release_empty_range thm
+R32240:32258 IntervalLocks <> release_empty_range thm
+R32354:32367 IntervalLocks <> release_parent thm
+R32354:32367 IntervalLocks <> release_parent thm
+ind 32704:32707 <> step
+constr 32741:32749 <> step_lock
+constr 32826:32837 <> step_upgrade
+constr 32913:32924 <> step_release
+R32716:32719 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R32711:32715 IntervalLocks <> table def
+R32725:32728 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R32720:32724 IntervalLocks <> table def
+binder 32760:32760 <> t:288
+binder 32762:32763 <> t':289
+binder 32765:32765 <> c:290
+binder 32767:32768 <> lo:291
+binder 32770:32771 <> hi:292
+binder 32773:32773 <> m:293
+R32808:32811 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R32798:32800 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R32782:32785 IntervalLocks <> lock def
+R32787:32787 IntervalLocks <> t:288 var
+R32789:32789 IntervalLocks <> c:290 var
+R32791:32792 IntervalLocks <> lo:291 var
+R32794:32795 IntervalLocks <> hi:292 var
+R32797:32797 IntervalLocks <> m:293 var
+R32801:32804 Coq.Init.Datatypes <> Some constr
+R32806:32807 IntervalLocks <> t':289 var
+R32812:32815 IntervalLocks <> step:286 ind
+R32819:32820 IntervalLocks <> t':289 var
+R32817:32817 IntervalLocks <> t:288 var
+binder 32848:32848 <> t:294
+binder 32850:32851 <> t':295
+binder 32853:32853 <> c:296
+binder 32855:32856 <> lo:297
+binder 32858:32859 <> hi:298
+R32895:32898 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R32885:32887 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R32868:32874 IntervalLocks <> upgrade def
+R32876:32876 IntervalLocks <> t:294 var
+R32878:32878 IntervalLocks <> c:296 var
+R32880:32881 IntervalLocks <> lo:297 var
+R32883:32884 IntervalLocks <> hi:298 var
+R32888:32891 Coq.Init.Datatypes <> Some constr
+R32893:32894 IntervalLocks <> t':295 var
+R32899:32902 IntervalLocks <> step:286 ind
+R32906:32907 IntervalLocks <> t':295 var
+R32904:32904 IntervalLocks <> t:294 var
+binder 32935:32935 <> t:299
+binder 32937:32937 <> c:300
+binder 32939:32940 <> lo:301
+binder 32942:32943 <> hi:302
+R32952:32955 IntervalLocks <> step:286 ind
+R32960:32966 IntervalLocks <> release def
+R32968:32968 IntervalLocks <> t:299 var
+R32970:32970 IntervalLocks <> c:300 var
+R32972:32973 IntervalLocks <> lo:301 var
+R32975:32976 IntervalLocks <> hi:302 var
+R32957:32957 IntervalLocks <> t:299 var
+ind 33071:33079 <> reachable
+constr 33104:33116 <> reachable_nil
+constr 33137:33151 <> reachable_trans
+R33088:33091 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33083:33087 IntervalLocks <> table def
+R33120:33128 IntervalLocks <> reachable:303 ind
+R33130:33131 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+binder 33162:33162 <> t:305
+binder 33164:33165 <> t':306
+R33179:33182 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33168:33176 IntervalLocks <> reachable:303 ind
+R33178:33178 IntervalLocks <> t:305 var
+R33192:33195 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33183:33186 IntervalLocks <> step ind
+R33188:33188 IntervalLocks <> t:305 var
+R33190:33191 IntervalLocks <> t':306 var
+R33196:33204 IntervalLocks <> reachable:303 ind
+R33206:33207 IntervalLocks <> t':306 var
+prf 33217:33222 <> wf_nil
+R33226:33227 IntervalLocks <> wf def
+R33229:33230 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+prf 33328:33344 <> step_preserves_wf
+binder 33355:33355 <> t:307
+binder 33357:33358 <> t':308
+R33365:33368 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33361:33362 IntervalLocks <> wf def
+R33364:33364 IntervalLocks <> t:307 var
+R33378:33381 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33369:33372 IntervalLocks <> step ind
+R33374:33374 IntervalLocks <> t:307 var
+R33376:33377 IntervalLocks <> t':308 var
+R33382:33383 IntervalLocks <> wf def
+R33385:33386 IntervalLocks <> t':308 var
+R33448:33464 IntervalLocks <> lock_preserves_wf thm
+R33448:33464 IntervalLocks <> lock_preserves_wf thm
+R33485:33504 IntervalLocks <> upgrade_preserves_wf thm
+R33485:33504 IntervalLocks <> upgrade_preserves_wf thm
+R33524:33543 IntervalLocks <> release_preserves_wf thm
+R33524:33543 IntervalLocks <> release_preserves_wf thm
+prf 33635:33646 <> reachable_wf
+binder 33657:33657 <> t:309
+R33671:33674 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33660:33668 IntervalLocks <> reachable ind
+R33670:33670 IntervalLocks <> t:309 var
+R33675:33676 IntervalLocks <> wf def
+R33678:33678 IntervalLocks <> t:309 var
+R33725:33730 IntervalLocks <> wf_nil thm
+R33725:33730 IntervalLocks <> wf_nil thm
+R33744:33760 IntervalLocks <> step_preserves_wf thm
+R33744:33760 IntervalLocks <> step_preserves_wf thm
+prf 33941:33951 <> no_conflict
+binder 33962:33962 <> t:310
+binder 33964:33965 <> c1:311
+binder 33967:33968 <> c2:312
+binder 33970:33970 <> x:313
+binder 33972:33973 <> m1:314
+binder 33975:33976 <> m2:315
+R33993:33998 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33981:33990 IntervalLocks <> noconflict def
+R33992:33992 IntervalLocks <> t:310 var
+R34019:34024 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R33999:34008 IntervalLocks <> holds_mode def
+R34010:34010 IntervalLocks <> t:310 var
+R34012:34013 IntervalLocks <> c1:311 var
+R34015:34015 IntervalLocks <> x:313 var
+R34017:34018 IntervalLocks <> m1:314 var
+R34045:34050 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R34025:34034 IntervalLocks <> holds_mode def
+R34036:34036 IntervalLocks <> t:310 var
+R34038:34039 IntervalLocks <> c2:312 var
+R34041:34041 IntervalLocks <> x:313 var
+R34043:34044 IntervalLocks <> m2:315 var
+R34059:34064 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R34053:34056 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R34051:34052 IntervalLocks <> c1:311 var
+R34057:34058 IntervalLocks <> c2:312 var
+R34076:34079 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R34067:34069 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34065:34066 IntervalLocks <> m1:314 var
+R34070:34075 IntervalLocks <> Shared constr
+R34082:34084 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34080:34081 IntervalLocks <> m2:315 var
+R34085:34090 IntervalLocks <> Shared constr
+R34239:34242 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R34230:34232 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34222:34228 IntervalLocks <> en_mode proj
+R34233:34238 IntervalLocks <> Shared constr
+R34255:34257 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34247:34253 IntervalLocks <> en_mode proj
+R34258:34263 IntervalLocks <> Shared constr
+R34239:34242 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R34230:34232 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34222:34228 IntervalLocks <> en_mode proj
+R34233:34238 IntervalLocks <> Shared constr
+R34255:34257 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34247:34253 IntervalLocks <> en_mode proj
+R34258:34263 IntervalLocks <> Shared constr
+R34319:34324 IntervalLocks <> covers def
+R34350:34355 IntervalLocks <> covers def
+prf 34591:34596 <> safety
+binder 34607:34607 <> t:316
+binder 34609:34610 <> c1:317
+binder 34612:34613 <> c2:318
+binder 34615:34615 <> x:319
+binder 34617:34618 <> m1:320
+binder 34620:34621 <> m2:321
+R34637:34642 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R34626:34634 IntervalLocks <> reachable ind
+R34636:34636 IntervalLocks <> t:316 var
+R34663:34668 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R34643:34652 IntervalLocks <> holds_mode def
+R34654:34654 IntervalLocks <> t:316 var
+R34656:34657 IntervalLocks <> c1:317 var
+R34659:34659 IntervalLocks <> x:319 var
+R34661:34662 IntervalLocks <> m1:320 var
+R34689:34694 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R34669:34678 IntervalLocks <> holds_mode def
+R34680:34680 IntervalLocks <> t:316 var
+R34682:34683 IntervalLocks <> c2:318 var
+R34685:34685 IntervalLocks <> x:319 var
+R34687:34688 IntervalLocks <> m2:321 var
+R34703:34708 Coq.Init.Logic <> ::type_scope:x_'->'_x not
+R34697:34700 Coq.Init.Logic <> ::type_scope:x_'<>'_x not
+R34695:34696 IntervalLocks <> c1:317 var
+R34701:34702 IntervalLocks <> c2:318 var
+R34720:34723 Coq.Init.Logic <> ::type_scope:x_'/\'_x not
+R34711:34713 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34709:34710 IntervalLocks <> m1:320 var
+R34714:34719 IntervalLocks <> Shared constr
+R34726:34728 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R34724:34725 IntervalLocks <> m2:321 var
+R34729:34734 IntervalLocks <> Shared constr
+R34790:34801 IntervalLocks <> reachable_wf thm
+R34790:34801 IntervalLocks <> reachable_wf thm
+R34830:34840 IntervalLocks <> no_conflict thm
+R34830:34840 IntervalLocks <> no_conflict thm
+def 35075:35080 <> holdsb
+R35087:35091 IntervalLocks <> table def
+binder 35083:35083 <> t:322
+R35099:35104 IntervalLocks <> client def
+binder 35095:35095 <> c:323
+R35112:35114 Coq.Init.Datatypes <> nat ind
+binder 35108:35108 <> x:324
+R35119:35122 Coq.Init.Datatypes <> bool ind
+R35129:35135 Coq.Lists.List <> existsb def
+R35233:35233 IntervalLocks <> t:322 var
+binder 35142:35142 <> e:325
+R35211:35215 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R35230:35230 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R35170:35194 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R35210:35210 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R35147:35153 Coq.Arith.PeanoNat Nat eqb def
+R35155:35155 IntervalLocks <> c:323 var
+R35160:35168 IntervalLocks <> en_client proj
+R35157:35157 IntervalLocks <> e:325 var
+R35204:35208 Coq.Arith.PeanoNat <> ::nat_scope:x_'<=?'_x not
+R35198:35202 IntervalLocks <> en_lo proj
+R35195:35195 IntervalLocks <> e:325 var
+R35209:35209 IntervalLocks <> x:324 var
+R35217:35220 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R35216:35216 IntervalLocks <> x:324 var
+R35224:35228 IntervalLocks <> en_hi proj
+R35221:35221 IntervalLocks <> e:325 var
+prf 35243:35253 <> holdsb_spec
+binder 35264:35264 <> t:326
+binder 35266:35266 <> c:327
+binder 35268:35268 <> x:328
+R35290:35294 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R35283:35285 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R35271:35276 IntervalLocks <> holdsb def
+R35278:35278 IntervalLocks <> t:326 var
+R35280:35280 IntervalLocks <> c:327 var
+R35282:35282 IntervalLocks <> x:328 var
+R35286:35289 Coq.Init.Datatypes <> true constr
+R35295:35299 IntervalLocks <> holds def
+R35301:35301 IntervalLocks <> t:326 var
+R35303:35303 IntervalLocks <> c:327 var
+R35305:35305 IntervalLocks <> x:328 var
+R35338:35343 IntervalLocks <> holdsb def
+R35346:35350 IntervalLocks <> holds def
+R35361:35374 Coq.Lists.List <> existsb_exists thm
+R35361:35374 Coq.Lists.List <> existsb_exists thm
+R35361:35374 Coq.Lists.List <> existsb_exists thm
+R35418:35426 Coq.Init.Datatypes <> andb_prop thm
+R35418:35426 Coq.Init.Datatypes <> andb_prop thm
+R35451:35459 Coq.Init.Datatypes <> andb_prop thm
+R35451:35459 Coq.Init.Datatypes <> andb_prop thm
+R35489:35498 Coq.Arith.PeanoNat Nat eqb_eq thm
+R35489:35498 Coq.Arith.PeanoNat Nat eqb_eq thm
+R35513:35522 Coq.Arith.PeanoNat Nat leb_le thm
+R35513:35522 Coq.Arith.PeanoNat Nat leb_le thm
+R35538:35547 Coq.Arith.PeanoNat Nat ltb_lt thm
+R35538:35547 Coq.Arith.PeanoNat Nat ltb_lt thm
+R35578:35583 IntervalLocks <> covers def
+R35674:35686 Coq.Bool.Bool <> andb_true_iff thm
+R35674:35686 Coq.Bool.Bool <> andb_true_iff thm
+R35704:35713 Coq.Arith.PeanoNat Nat ltb_lt thm
+R35704:35713 Coq.Arith.PeanoNat Nat ltb_lt thm
+R35738:35750 Coq.Bool.Bool <> andb_true_iff thm
+R35738:35750 Coq.Bool.Bool <> andb_true_iff thm
+R35767:35776 Coq.Arith.PeanoNat Nat eqb_eq thm
+R35767:35776 Coq.Arith.PeanoNat Nat eqb_eq thm
+R35811:35820 Coq.Arith.PeanoNat Nat leb_le thm
+R35811:35820 Coq.Arith.PeanoNat Nat leb_le thm
+def 35851:35861 <> holds_modeb
+R35868:35872 IntervalLocks <> table def
+binder 35864:35864 <> t:329
+R35880:35885 IntervalLocks <> client def
+binder 35876:35876 <> c:330
+R35893:35895 Coq.Init.Datatypes <> nat ind
+binder 35889:35889 <> x:331
+R35903:35906 IntervalLocks <> mode ind
+binder 35899:35899 <> m:332
+R35911:35914 Coq.Init.Datatypes <> bool ind
+R35921:35927 Coq.Lists.List <> existsb def
+R36071:36071 IntervalLocks <> t:329 var
+binder 35934:35934 <> e:333
+R36023:36046 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R36003:36007 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R36022:36022 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R35962:35986 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R36002:36002 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R35939:35945 Coq.Arith.PeanoNat Nat eqb def
+R35947:35947 IntervalLocks <> c:330 var
+R35952:35960 IntervalLocks <> en_client proj
+R35949:35949 IntervalLocks <> e:333 var
+R35996:36000 Coq.Arith.PeanoNat <> ::nat_scope:x_'<=?'_x not
+R35990:35994 IntervalLocks <> en_lo proj
+R35987:35987 IntervalLocks <> e:333 var
+R36001:36001 IntervalLocks <> x:331 var
+R36009:36012 Coq.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R36008:36008 IntervalLocks <> x:331 var
+R36016:36020 IntervalLocks <> en_hi proj
+R36013:36013 IntervalLocks <> e:333 var
+R36047:36054 IntervalLocks <> mode_eqb def
+R36059:36065 IntervalLocks <> en_mode proj
+R36056:36056 IntervalLocks <> e:333 var
+R36068:36068 IntervalLocks <> m:332 var
+prf 36081:36096 <> holds_modeb_spec
+binder 36107:36107 <> t:334
+binder 36109:36109 <> c:335
+binder 36111:36111 <> x:336
+binder 36113:36113 <> m:337
+R36144:36148 Coq.Init.Logic <> ::type_scope:x_'<->'_x not
+R36137:36139 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R36118:36128 IntervalLocks <> holds_modeb def
+R36130:36130 IntervalLocks <> t:334 var
+R36132:36132 IntervalLocks <> c:335 var
+R36134:36134 IntervalLocks <> x:336 var
+R36136:36136 IntervalLocks <> m:337 var
+R36140:36143 Coq.Init.Datatypes <> true constr
+R36149:36158 IntervalLocks <> holds_mode def
+R36160:36160 IntervalLocks <> t:334 var
+R36162:36162 IntervalLocks <> c:335 var
+R36164:36164 IntervalLocks <> x:336 var
+R36166:36166 IntervalLocks <> m:337 var
+R36201:36211 IntervalLocks <> holds_modeb def
+R36214:36223 IntervalLocks <> holds_mode def
+R36234:36247 Coq.Lists.List <> existsb_exists thm
+R36234:36247 Coq.Lists.List <> existsb_exists thm
+R36234:36247 Coq.Lists.List <> existsb_exists thm
+R36291:36299 Coq.Init.Datatypes <> andb_prop thm
+R36291:36299 Coq.Init.Datatypes <> andb_prop thm
+R36323:36331 Coq.Init.Datatypes <> andb_prop thm
+R36323:36331 Coq.Init.Datatypes <> andb_prop thm
+R36360:36368 Coq.Init.Datatypes <> andb_prop thm
+R36360:36368 Coq.Init.Datatypes <> andb_prop thm
+R36398:36407 Coq.Arith.PeanoNat Nat eqb_eq thm
+R36398:36407 Coq.Arith.PeanoNat Nat eqb_eq thm
+R36422:36431 Coq.Arith.PeanoNat Nat leb_le thm
+R36422:36431 Coq.Arith.PeanoNat Nat leb_le thm
+R36451:36460 Coq.Arith.PeanoNat Nat ltb_lt thm
+R36451:36460 Coq.Arith.PeanoNat Nat ltb_lt thm
+R36476:36486 IntervalLocks <> mode_eqb_eq thm
+R36476:36486 IntervalLocks <> mode_eqb_eq thm
+R36516:36521 IntervalLocks <> covers def
+R36617:36629 Coq.Bool.Bool <> andb_true_iff thm
+R36617:36629 Coq.Bool.Bool <> andb_true_iff thm
+R36647:36657 IntervalLocks <> mode_eqb_eq thm
+R36647:36657 IntervalLocks <> mode_eqb_eq thm
+R36681:36693 Coq.Bool.Bool <> andb_true_iff thm
+R36681:36693 Coq.Bool.Bool <> andb_true_iff thm
+R36711:36720 Coq.Arith.PeanoNat Nat ltb_lt thm
+R36711:36720 Coq.Arith.PeanoNat Nat ltb_lt thm
+R36745:36757 Coq.Bool.Bool <> andb_true_iff thm
+R36745:36757 Coq.Bool.Bool <> andb_true_iff thm
+R36774:36783 Coq.Arith.PeanoNat Nat eqb_eq thm
+R36774:36783 Coq.Arith.PeanoNat Nat eqb_eq thm
+R36818:36827 Coq.Arith.PeanoNat Nat leb_le thm
+R36818:36827 Coq.Arith.PeanoNat Nat leb_le thm
+def 37113:37117 <> sc_t1
+R37121:37125 IntervalLocks <> table def
+R37138:37141 IntervalLocks <> lock def
+R37143:37144 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R37154:37159 IntervalLocks <> Shared constr
+R37166:37169 Coq.Init.Datatypes <> Some constr
+R37180:37183 Coq.Init.Datatypes <> None constr
+R37188:37189 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+def 37318:37322 <> sc_t2
+R37326:37330 IntervalLocks <> table def
+R37335:37341 IntervalLocks <> release def
+R37343:37347 IntervalLocks <> sc_t1 def
+def 37506:37514 <> sc_denied
+R37518:37523 Coq.Init.Datatypes <> option ind
+R37525:37529 IntervalLocks <> table def
+R37534:37537 IntervalLocks <> lock def
+R37539:37543 IntervalLocks <> sc_t2 def
+R37553:37561 IntervalLocks <> Exclusive constr
+def 37716:37720 <> sc_t3
+R37724:37728 IntervalLocks <> table def
+R37741:37744 IntervalLocks <> lock def
+R37746:37750 IntervalLocks <> sc_t2 def
+R37760:37765 IntervalLocks <> Shared constr
+R37772:37775 Coq.Init.Datatypes <> Some constr
+R37786:37789 Coq.Init.Datatypes <> None constr
+R37794:37795 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+def 38025:38037 <> sc_upg_denied
+R38041:38046 Coq.Init.Datatypes <> option ind
+R38048:38052 IntervalLocks <> table def
+R38057:38063 IntervalLocks <> upgrade def
+R38065:38069 IntervalLocks <> sc_t3 def
+def 38092:38099 <> sc_after
+R38103:38107 IntervalLocks <> table def
+R38112:38122 IntervalLocks <> req_upgrade def
+R38124:38128 IntervalLocks <> sc_t3 def
+def 38278:38286 <> sc_upg_ok
+R38290:38295 Coq.Init.Datatypes <> option ind
+R38297:38301 IntervalLocks <> table def
+R38306:38312 IntervalLocks <> upgrade def
+R38314:38318 IntervalLocks <> sc_t2 def
+def 38339:38343 <> sc_t4
+R38347:38351 IntervalLocks <> table def
+R38364:38372 IntervalLocks <> sc_upg_ok def
+R38379:38382 Coq.Init.Datatypes <> Some constr
+R38393:38396 Coq.Init.Datatypes <> None constr
+R38401:38402 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+prf 38458:38473 <> sc_lock1_granted
+R38501:38503 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R38479:38482 IntervalLocks <> lock def
+R38484:38485 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R38495:38500 IntervalLocks <> Shared constr
+R38504:38507 Coq.Init.Datatypes <> Some constr
+R38509:38509 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R38532:38532 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R38510:38516 IntervalLocks <> mkEntry constr
+R38526:38531 IntervalLocks <> Shared constr
+prf 38567:38574 <> sc_split
+R38585:38587 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R38580:38584 IntervalLocks <> sc_t2 def
+R38588:38588 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R38610:38611 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R38635:38635 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R38589:38595 IntervalLocks <> mkEntry constr
+R38604:38609 IntervalLocks <> Shared constr
+R38612:38618 IntervalLocks <> mkEntry constr
+R38629:38634 IntervalLocks <> Shared constr
+prf 38670:38688 <> sc_exclusive_denied
+R38701:38703 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R38692:38700 IntervalLocks <> sc_denied def
+R38704:38707 Coq.Init.Datatypes <> None constr
+prf 38742:38756 <> sc_left_valid_0
+R38760:38764 IntervalLocks <> holds def
+R38766:38770 IntervalLocks <> sc_t2 def
+R38791:38795 Coq.Init.Logic <> proj1 thm
+R38798:38808 IntervalLocks <> holdsb_spec thm
+R38791:38795 Coq.Init.Logic <> proj1 thm
+R38798:38808 IntervalLocks <> holdsb_spec thm
+prf 38844:38859 <> sc_left_valid_29
+R38863:38867 IntervalLocks <> holds def
+R38869:38873 IntervalLocks <> sc_t2 def
+R38895:38899 Coq.Init.Logic <> proj1 thm
+R38902:38912 IntervalLocks <> holdsb_spec thm
+R38895:38899 Coq.Init.Logic <> proj1 thm
+R38902:38912 IntervalLocks <> holdsb_spec thm
+prf 38948:38964 <> sc_right_valid_60
+R38968:38972 IntervalLocks <> holds def
+R38974:38978 IntervalLocks <> sc_t2 def
+R39000:39004 Coq.Init.Logic <> proj1 thm
+R39007:39017 IntervalLocks <> holdsb_spec thm
+R39000:39004 Coq.Init.Logic <> proj1 thm
+R39007:39017 IntervalLocks <> holdsb_spec thm
+prf 39053:39069 <> sc_right_valid_99
+R39073:39077 IntervalLocks <> holds def
+R39079:39083 IntervalLocks <> sc_t2 def
+R39105:39109 Coq.Init.Logic <> proj1 thm
+R39112:39122 IntervalLocks <> holdsb_spec thm
+R39105:39109 Coq.Init.Logic <> proj1 thm
+R39112:39122 IntervalLocks <> holdsb_spec thm
+prf 39158:39174 <> sc_middle_gone_30
+R39178:39179 Coq.Init.Logic <> ::type_scope:'~'_x not
+R39180:39184 IntervalLocks <> holds def
+R39186:39190 IntervalLocks <> sc_t2 def
+R39221:39231 IntervalLocks <> holdsb_spec thm
+R39221:39231 IntervalLocks <> holdsb_spec thm
+prf 39265:39281 <> sc_middle_gone_59
+R39285:39286 Coq.Init.Logic <> ::type_scope:'~'_x not
+R39287:39291 IntervalLocks <> holds def
+R39293:39297 IntervalLocks <> sc_t2 def
+R39328:39338 IntervalLocks <> holdsb_spec thm
+R39328:39338 IntervalLocks <> holdsb_spec thm
+prf 39372:39395 <> sc_shared_shared_granted
+R39426:39428 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R39401:39404 IntervalLocks <> lock def
+R39406:39410 IntervalLocks <> sc_t2 def
+R39420:39425 IntervalLocks <> Shared constr
+R39429:39432 Coq.Init.Datatypes <> Some constr
+R39457:39460 Coq.Init.Datatypes <> ::list_scope:x_'::'_x not
+R39435:39441 IntervalLocks <> mkEntry constr
+R39451:39456 IntervalLocks <> Shared constr
+R39461:39465 IntervalLocks <> sc_t2 def
+prf 39501:39517 <> sc_upgrade_denied
+R39534:39536 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R39521:39533 IntervalLocks <> sc_upg_denied def
+R39537:39540 Coq.Init.Datatypes <> None constr
+prf 39575:39596 <> sc_upgrade_keeps_table
+R39608:39610 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R39600:39607 IntervalLocks <> sc_after def
+R39611:39615 IntervalLocks <> sc_t3 def
+prf 39650:39670 <> sc_shared_lock_intact
+R39674:39675 Coq.Lists.List <> In def
+R39703:39710 IntervalLocks <> sc_after def
+R39678:39684 IntervalLocks <> mkEntry constr
+R39695:39700 IntervalLocks <> Shared constr
+prf 39745:39770 <> sc_shared_lock_intact_mode
+R39774:39783 IntervalLocks <> holds_mode def
+R39785:39792 IntervalLocks <> sc_after def
+R39799:39804 IntervalLocks <> Shared constr
+R39821:39825 Coq.Init.Logic <> proj1 thm
+R39828:39843 IntervalLocks <> holds_modeb_spec thm
+R39821:39825 Coq.Init.Logic <> proj1 thm
+R39828:39843 IntervalLocks <> holds_modeb_spec thm
+prf 39881:39901 <> sc_upgrade_ok_granted
+R39916:39918 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R39907:39915 IntervalLocks <> sc_upg_ok def
+R39919:39922 Coq.Init.Datatypes <> Some constr
+R39924:39924 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R39949:39950 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R39974:39974 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R39925:39931 IntervalLocks <> mkEntry constr
+R39940:39948 IntervalLocks <> Exclusive constr
+R39951:39957 IntervalLocks <> mkEntry constr
+R39968:39973 IntervalLocks <> Shared constr
+prf 40009:40038 <> sc_shared_after_upgrade_denied
+R40066:40068 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R40042:40045 IntervalLocks <> lock def
+R40047:40051 IntervalLocks <> sc_t4 def
+R40060:40065 IntervalLocks <> Shared constr
+R40069:40072 Coq.Init.Datatypes <> None constr
+def 40186:40193 <> lock_eqb
+R40204:40208 IntervalLocks <> entry rec
+binder 40196:40197 <> e1:338
+binder 40199:40200 <> e2:339
+R40213:40216 Coq.Init.Datatypes <> bool ind
+R40324:40329 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R40292:40298 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R40323:40323 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R40260:40266 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R40291:40291 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R40223:40229 Coq.Arith.PeanoNat Nat eqb def
+R40235:40243 IntervalLocks <> en_client proj
+R40231:40232 IntervalLocks <> e1:338 var
+R40250:40258 IntervalLocks <> en_client proj
+R40246:40247 IntervalLocks <> e2:339 var
+R40277:40280 Coq.Arith.PeanoNat <> ::nat_scope:x_'=?'_x not
+R40271:40275 IntervalLocks <> en_lo proj
+R40267:40268 IntervalLocks <> e1:338 var
+R40285:40289 IntervalLocks <> en_lo proj
+R40281:40282 IntervalLocks <> e2:339 var
+R40309:40312 Coq.Arith.PeanoNat <> ::nat_scope:x_'=?'_x not
+R40303:40307 IntervalLocks <> en_hi proj
+R40299:40300 IntervalLocks <> e1:338 var
+R40317:40321 IntervalLocks <> en_hi proj
+R40313:40314 IntervalLocks <> e2:339 var
+R40330:40337 IntervalLocks <> mode_eqb def
+R40343:40349 IntervalLocks <> en_mode proj
+R40339:40340 IntervalLocks <> e1:338 var
+R40356:40362 IntervalLocks <> en_mode proj
+R40352:40353 IntervalLocks <> e2:339 var
+def 40378:40386 <> table_eqb
+R40397:40401 IntervalLocks <> table def
+binder 40389:40390 <> t1:340
+binder 40392:40393 <> t2:341
+R40406:40409 Coq.Init.Datatypes <> bool ind
+R40416:40416 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R40439:40445 Coq.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R40426:40429 Coq.Arith.PeanoNat <> ::nat_scope:x_'=?'_x not
+R40417:40422 Coq.Init.Datatypes <> length def
+R40424:40425 IntervalLocks <> t1:340 var
+R40430:40435 Coq.Init.Datatypes <> length def
+R40437:40438 IntervalLocks <> t2:341 var
+R40446:40452 Coq.Lists.List <> forallb def
+R40491:40497 Coq.Lists.List <> combine def
+R40502:40503 IntervalLocks <> t2:341 var
+R40499:40500 IntervalLocks <> t1:340 var
+binder 40459:40459 <> p:342
+R40464:40471 IntervalLocks <> lock_eqb def
+R40474:40476 Coq.Init.Datatypes <> fst def
+R40478:40478 IntervalLocks <> p:342 var
+R40482:40484 Coq.Init.Datatypes <> snd def
+R40486:40486 IntervalLocks <> p:342 var
+def 40519:40524 <> checks
+R40528:40531 Coq.Init.Datatypes <> list ind
+R40533:40536 Coq.Init.Datatypes <> bool ind
+R40543:40553 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R40622:40637 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R40678:40693 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R40758:40773 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R40829:40844 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R40861:40876 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R40894:40909 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R40927:40942 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R40960:40975 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R41000:41015 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R41040:41055 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R41127:41142 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R41202:41217 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R41242:41257 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R41278:41293 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R41314:41329 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R41362:41377 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R41410:41425 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R41481:41496 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R41528:41543 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R41576:41591 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R41662:41665 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R40560:40563 IntervalLocks <> lock def
+R40565:40566 Coq.Lists.List ListNotations ::list_scope:'['_']' not
+R40576:40581 IntervalLocks <> Shared constr
+R40588:40591 Coq.Init.Datatypes <> Some constr
+R40598:40601 Coq.Init.Datatypes <> true constr
+R40605:40608 Coq.Init.Datatypes <> None constr
+R40613:40617 Coq.Init.Datatypes <> false constr
+R40638:40646 IntervalLocks <> table_eqb def
+R40648:40652 IntervalLocks <> sc_t1 def
+R40654:40654 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R40677:40677 Coq.Lists.List ListNotations ::list_scope:'['_x_']' not
+R40655:40661 IntervalLocks <> mkEntry constr
+R40671:40676 IntervalLocks <> Shared constr
+R40694:40702 IntervalLocks <> table_eqb def
+R40704:40708 IntervalLocks <> sc_t2 def
+R40710:40710 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R40732:40733 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R40757:40757 Coq.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R40711:40717 IntervalLocks <> mkEntry constr
+R40726:40731 IntervalLocks <> Shared constr
+R40734:40740 IntervalLocks <> mkEntry constr
+R40751:40756 IntervalLocks <> Shared constr
+R40780:40788 IntervalLocks <> sc_denied def
+R40795:40798 Coq.Init.Datatypes <> None constr
+R40803:40806 Coq.Init.Datatypes <> true constr
+R40810:40813 Coq.Init.Datatypes <> Some constr
+R40820:40824 Coq.Init.Datatypes <> false constr
+R40845:40850 IntervalLocks <> holdsb def
+R40852:40856 IntervalLocks <> sc_t2 def
+R40877:40882 IntervalLocks <> holdsb def
+R40884:40888 IntervalLocks <> sc_t2 def
+R40910:40915 IntervalLocks <> holdsb def
+R40917:40921 IntervalLocks <> sc_t2 def
+R40943:40948 IntervalLocks <> holdsb def
+R40950:40954 IntervalLocks <> sc_t2 def
+R40976:40979 Coq.Init.Datatypes <> negb def
+R40982:40987 IntervalLocks <> holdsb def
+R40989:40993 IntervalLocks <> sc_t2 def
+R41016:41019 Coq.Init.Datatypes <> negb def
+R41022:41027 IntervalLocks <> holdsb def
+R41029:41033 IntervalLocks <> sc_t2 def
+R41062:41065 IntervalLocks <> lock def
+R41067:41071 IntervalLocks <> sc_t2 def
+R41081:41086 IntervalLocks <> Shared constr
+R41093:41096 Coq.Init.Datatypes <> Some constr
+R41103:41106 Coq.Init.Datatypes <> true constr
+R41110:41113 Coq.Init.Datatypes <> None constr
+R41118:41122 Coq.Init.Datatypes <> false constr
+R41149:41161 IntervalLocks <> sc_upg_denied def
+R41168:41171 Coq.Init.Datatypes <> None constr
+R41176:41179 Coq.Init.Datatypes <> true constr
+R41183:41186 Coq.Init.Datatypes <> Some constr
+R41193:41197 Coq.Init.Datatypes <> false constr
+R41218:41226 IntervalLocks <> table_eqb def
+R41228:41235 IntervalLocks <> sc_after def
+R41237:41241 IntervalLocks <> sc_t3 def
+R41258:41263 IntervalLocks <> holdsb def
+R41265:41272 IntervalLocks <> sc_after def
+R41294:41299 IntervalLocks <> holdsb def
+R41301:41308 IntervalLocks <> sc_after def
+R41330:41340 IntervalLocks <> holds_modeb def
+R41342:41349 IntervalLocks <> sc_after def
+R41356:41361 IntervalLocks <> Shared constr
+R41378:41388 IntervalLocks <> holds_modeb def
+R41390:41397 IntervalLocks <> sc_after def
+R41404:41409 IntervalLocks <> Shared constr
+R41432:41440 IntervalLocks <> sc_upg_ok def
+R41447:41450 Coq.Init.Datatypes <> Some constr
+R41457:41460 Coq.Init.Datatypes <> true constr
+R41464:41467 Coq.Init.Datatypes <> None constr
+R41472:41476 Coq.Init.Datatypes <> false constr
+R41497:41507 IntervalLocks <> holds_modeb def
+R41509:41513 IntervalLocks <> sc_t4 def
+R41519:41527 IntervalLocks <> Exclusive constr
+R41544:41554 IntervalLocks <> holds_modeb def
+R41556:41560 IntervalLocks <> sc_t4 def
+R41567:41575 IntervalLocks <> Exclusive constr
+R41598:41601 IntervalLocks <> lock def
+R41603:41607 IntervalLocks <> sc_t4 def
+R41616:41621 IntervalLocks <> Shared constr
+R41628:41631 Coq.Init.Datatypes <> None constr
+R41636:41639 Coq.Init.Datatypes <> true constr
+R41643:41646 Coq.Init.Datatypes <> Some constr
+R41653:41657 Coq.Init.Datatypes <> false constr
+def 41680:41690 <> scenario_ok
+R41694:41697 Coq.Init.Datatypes <> bool ind
+R41702:41708 Coq.Lists.List <> forallb def
+R41730:41735 IntervalLocks <> checks def
+R41719:41722 Coq.Init.Datatypes <> bool ind
+binder 41715:41715 <> b:343
+R41727:41727 IntervalLocks <> b:343 var
+prf 41787:41806 <> scenario_checks_pass
+R41821:41823 Coq.Init.Logic <> ::type_scope:x_'='_x not
+R41810:41820 IntervalLocks <> scenario_ok def
+R41824:41827 Coq.Init.Datatypes <> true constr
+R42058:42067 Coq.extraction.Extraction <> <> lib
+R42085:42098 Coq.extraction.ExtrOcamlBasic <> <> lib
+R42100:42114 Coq.extraction.ExtrOcamlNatInt <> <> lib
